@@ -1,0 +1,41 @@
+{
+  "name": "gathertable-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && npm run check:consumer-output && npm run check:internal-links",
+    "build:production": "tsx scripts/check-launch-readiness.ts && next build && npm run check:consumer-output && npm run check:internal-links",
+    "start": "next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "scrape": "tsx scripts/scrape-products.ts",
+    "check:consumer-output": "tsx scripts/check-consumer-output.ts out",
+    "check:internal-links": "tsx scripts/check-internal-links.ts out"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "cheerio": "^1.1.2",
+    "framer-motion": "^12.23.24",
+    "next": "^16.0.7",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "sharp": "^0.34.5",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.7",
+    "jsdom": "^27.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}

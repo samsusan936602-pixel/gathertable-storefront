@@ -1,0 +1,69 @@
+{
+  "capturedAt": "2026-07-11T11:39:34.241Z",
+  "sources": [
+    {
+      "url": "https://www.dicegamedepot.com/dice-trays-and-towers/",
+      "pattern": {}
+    },
+    {
+      "url": "https://www.dicegamedepot.com/gaming-supplies-and-accessories/",
+      "pattern": {}
+    },
+    {
+      "url": "https://www.dicegamedepot.com/dice-bags-cases-storage/",
+      "pattern": {}
+    },
+    {
+      "url": "https://darkwoodgaming.com/",
+      "pattern": {}
+    }
+  ],
+  "discovered": 60,
+  "imported": 49,
+  "errors": [
+    {
+      "url": "https://www.dicegamedepot.com/dice-trays-and-towers/",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://www.dicegamedepot.com/pawns-chips-markers-and-tokens/",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://www.dicegamedepot.com/dice-bags-cases-storage/",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://darkwoodgaming.com/products/token-tray",
+      "error": "Image downloads failed"
+    },
+    {
+      "url": "https://darkwoodgaming.com/products/character-crate",
+      "error": "Image downloads failed"
+    },
+    {
+      "url": "https://darkwoodgaming.com/products/area-of-effect-templates",
+      "error": "Image downloads failed"
+    },
+    {
+      "url": "https://darkwoodgaming.com/collections/all-products/products/token-tray",
+      "error": "Image downloads failed"
+    },
+    {
+      "url": "https://darkwoodgaming.com/collections/all-products/products/minimalist-miniature-tokens",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://darkwoodgaming.com/collections/all-products/products/minimalist-miniature-tokens-box",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://darkwoodgaming.com/collections/all-products/products/deluxe-minimalist-miniature-tokens-with-additional-tokens",
+      "error": "No product JSON-LD or image"
+    },
+    {
+      "url": "https://darkwoodgaming.com/collections/all-products/products/character-crate",
+      "error": "No product JSON-LD or image"
+    }
+  ]
+}
