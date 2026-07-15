@@ -8,3 +8,7 @@ coverage/
 output/
 *.tsbuildinfo
 .candidate-catalog/
+.superpowers/
+.env
+prisma/*.db
+prisma/*.db-journal

@@ -34,7 +34,7 @@ describe("customer-facing copy", () => {
   it("states checkout availability in the FAQ", () => {
     render(<FaqPage />);
     expect(screen.getByText("Can I place an order online?")).toBeInTheDocument();
-    expect(screen.getByText("Online checkout is currently unavailable.")).toBeInTheDocument();
+    expect(screen.getByText("Online checkout is available.")).toBeInTheDocument();
     expect(document.body).not.toHaveTextContent(internalCopy);
   });
 

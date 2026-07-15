@@ -1,24 +1,28 @@
 import { cleanup, render, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+vi.mock("next/navigation", () => ({ useRouter: () => ({ refresh: vi.fn() }) }));
+
 import { AuthForm } from "@/components/auth-form";
 import ContactPage from "@/app/contact/page";
 
 afterEach(cleanup);
 
-describe("unavailable customer services", () => {
-  it("does not expose fake account credentials", () => {
+describe("real customer services", () => {
+  it("presents account registration and sign-in", () => {
     render(<AuthForm />);
-    expect(screen.getByRole("heading", { name: "Account access is currently unavailable." })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Continue shopping" })).toHaveAttribute("href", "/shop");
-    expect(screen.queryByRole("textbox")).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Sign in" })).toBeInTheDocument();
+    expect(screen.getByRole("textbox", { name: "Email" })).toBeInTheDocument();
+    expect(screen.getByText("Don't have an account?")).toBeInTheDocument();
     expect(screen.queryByText(/demo|test|production/i)).not.toBeInTheDocument();
   });
 
-  it("does not expose an unconnected support form or address", () => {
+  it("presents a working contact form", () => {
     render(<ContactPage />);
-    expect(screen.getByRole("heading", { name: "Customer support is currently unavailable." })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Read frequently asked questions" })).toHaveAttribute("href", "/faq");
-    expect(screen.queryByRole("textbox")).not.toBeInTheDocument();
-    expect(screen.queryByText(/@|demo|test|placeholder|production/i)).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Get in touch" })).toBeInTheDocument();
+    expect(screen.getByRole("textbox", { name: "Name" })).toBeInTheDocument();
+    expect(screen.getByRole("combobox", { name: "Topic" })).toBeInTheDocument();
+    expect(screen.getByRole("textbox", { name: "Message" })).toBeInTheDocument();
+    expect(screen.queryByText(/demo|test|placeholder|production/i)).not.toBeInTheDocument();
   });
 });

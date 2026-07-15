@@ -11,13 +11,12 @@ describe("merchant trust pages",()=>{
     for(const [name,href] of [["Shop","/shop"],["About","/about"],["Contact","/contact"],["FAQ","/faq"],["Shipping","/policies/shipping"],["Returns & refunds","/policies/returns"],["Privacy","/policies/privacy"],["Terms","/policies/terms"],["Cookie notice","/policies/cookies"],["Accessibility","/policies/accessibility"],["Your privacy choices","/privacy-choices"]]){
       expect(screen.getByRole("link",{name})).toHaveAttribute("href",href);
     }
-    expect(document.body).not.toHaveTextContent(/Colorado|United States/i);
     expect(document.body).not.toHaveTextContent(/secure payment|guaranteed approval/i);
   });
   it("provides an honest contact route state",()=>{
     render(<ContactPage/>);
-    expect(screen.getByRole("heading",{name:"Customer support is currently unavailable."})).toBeInTheDocument();
-    expect(screen.queryByRole("link",{name:/email/i})).not.toBeInTheDocument();
+    expect(screen.getByRole("heading",{name:"Get in touch"})).toBeInTheDocument();
+    expect(screen.getByRole("textbox",{name:"Email"})).toBeInTheDocument();
   });
   it("covers common customer service questions",()=>{
     render(<FaqPage/>);
