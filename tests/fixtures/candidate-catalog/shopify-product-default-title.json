@@ -1,0 +1,7 @@
+{
+  "id": 555,
+  "title": "Plain Dice Cup",
+  "options": [{ "name": "Title", "values": ["Default Title"] }],
+  "variants": [{ "id": 556, "sku": "CUP-PLAIN", "price": "12.00", "available": true, "option1": "Default Title" }],
+  "images": ["https://cdn.shopify.com/cup.jpg"]
+}

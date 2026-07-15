@@ -1076,5 +1076,1575 @@
       "status": "temporary-source"
     },
     "featured": false
+  },
+  {
+    "id": "DIT018",
+    "slug": "mini-dice-tower-birdhouse",
+    "sku": "DIT018",
+    "title": "Mini Dice Tower - Birdhouse",
+    "description": "Structured dimensions are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1799,
+    "images": [
+      "/images/products/mini-dice-tower-birdhouse-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Assembled ready to roll 6.77\" x 7.36\" x 3.38\" (172mm x 187mm x 86mm) | Assembled folded for transport 2.75\" x 7\" x 3.38\" (70mm x 178mm x 86mm)"
+    },
+    "variants": [],
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/mini-dice-tower-kit-birdhouse",
+      "capturedAt": "2026-07-15T04:03:16.183Z",
+      "status": "temporary-source"
+    },
+    "featured": false
+  },
+  {
+    "id": "DIT011",
+    "slug": "modular-dice-tower-base-side",
+    "sku": "DIT011",
+    "title": "Modular Dice Tower Base (Side)",
+    "description": "Structured dimensions are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-base-side-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.86\" x 3.16\" x 3.14\" (250mm x 80mm x 79mm)"
+    },
+    "variants": [],
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-base-side",
+      "capturedAt": "2026-07-15T04:03:19.241Z",
+      "status": "temporary-source"
+    },
+    "featured": false
+  },
+  {
+    "id": "DIT013",
+    "slug": "modular-dice-tower-gears",
+    "sku": "DIT013",
+    "title": "Modular Dice Tower - Gears",
+    "description": "Structured dimensions are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2699,
+    "images": [
+      "/images/products/modular-dice-tower-gears-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 5.54\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)."
+    },
+    "variants": [],
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tumbler-gears",
+      "capturedAt": "2026-07-15T04:03:24.429Z",
+      "status": "temporary-source"
+    },
+    "featured": false
+  },
+  {
+    "id": "DIT005",
+    "slug": "modular-dice-tower-stair",
+    "sku": "DIT005",
+    "title": "Modular Dice Tower - Stair",
+    "description": "Structured dimensions are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-stair-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 5.72\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "variants": [],
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-stair",
+      "capturedAt": "2026-07-15T04:03:28.675Z",
+      "status": "temporary-source"
+    },
+    "featured": false
+  },
+  {
+    "id": "DIT003",
+    "slug": "modular-dice-tower-base-simple",
+    "sku": "DIT003",
+    "title": "Modular Dice Tower Base (Simple)",
+    "description": "Structured dimensions are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-base-simple-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "4.23\" x 9.75\" x 3.28\" (107mm x 248mm x 83mm)"
+    },
+    "variants": [],
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tumblers-base-simple",
+      "capturedAt": "2026-07-15T04:03:32.269Z",
+      "status": "temporary-source"
+    },
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-DGJL-BLK",
+    "slug": "dragon-dice-jail",
+    "sku": "FG-GTCT-DGJL-BLK",
+    "title": "Dragon Dice Jail",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 3499,
+    "images": [
+      "/images/products/dragon-dice-jail-1.jpeg"
+    ],
+    "materials": [
+      "Polystone resin"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/dragon-dice-jail",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-OUTLNDS",
+    "slug": "the-outlands-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-OUTLNDS",
+    "title": "The Outlands Reversible Dice Tray",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/the-outlands-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/outlands-reversible-dice-tray",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-LOSTOUT",
+    "slug": "the-lost-outpost-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-LOSTOUT",
+    "title": "The Lost Outpost Reversible Dice Tray",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/the-lost-outpost-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/outpost-reversible-dice-tray",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-RLMMIST",
+    "slug": "realm-of-mist-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-RLMMIST",
+    "title": "Realm of Mist Reversible Dice Tray",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/realm-of-mist-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/realm-of-mist-reversible-dice-tray",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DCTRAY-PURPLE-ICON",
+    "slug": "the-icon-reversible-dice-tray",
+    "sku": "DCTRAY-PURPLE-ICON",
+    "title": "The Icon Reversible Dice Tray",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 2199,
+    "images": [
+      "/images/products/the-icon-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/icon-reversible-dice-tray",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-19001",
+    "slug": "strongbox-clear",
+    "sku": "AT-19001",
+    "title": "Strongbox - Clear",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 799,
+    "images": [
+      "/images/products/strongbox-clear-1.png"
+    ],
+    "materials": [
+      "Acrylic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/strongbox-clear",
+      "capturedAt": "2026-07-15T05:38:39.395Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-33706",
+    "slug": "fortress-2-card-drawers-vertical-black",
+    "sku": "AT-33706",
+    "title": "Fortress - 2-Card Drawers Vertical - Black",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 2499,
+    "images": [
+      "/images/products/fortress-2-card-drawers-vertical-black-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/fortress-2-card-drawers-vertical-black",
+      "capturedAt": "2026-07-15T05:38:39.395Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-33705",
+    "slug": "fortress-1-card-drawer-white",
+    "sku": "AT-33705",
+    "title": "Fortress - 1-Card Drawer - White",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/fortress-1-card-drawer-white-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/fortress-1-card-drawer-white",
+      "capturedAt": "2026-07-15T05:38:39.395Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "CT-TLSS-35PT-100",
+    "slug": "toploaders-35pt-100-count-with-100-soft-sleeves-premium-quality-ultra-clear-card-sleeves",
+    "sku": "CT-TLSS-35PT-100",
+    "title": "Toploaders 35pt (100 count) with 100 Soft Sleeves - Premium Quality Ultra Clear Card Sleeves",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1099,
+    "images": [
+      "/images/products/toploaders-35pt-100-count-with-100-soft-sleeves-premium-quality-ultra-clear-card-sleeves-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "For standard size trading cards measuring 2-1/2\" x 3-1/2\" and 35pt thickness. Interior trading card sleeve measures 2.7\" wide by 3.8\" tall"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/toploaders-35pt-100-count-with-100-soft-sleeves-premium-quality-ultra-clear-card-sleeves",
+      "capturedAt": "2026-07-15T05:38:44.148Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-BI-TOME-DLX-BLKGLD",
+    "slug": "book-of-incantations-spell-card-book-deluxe-tome-edition-with-8-magic-item-cards",
+    "sku": "FG-BI-TOME-DLX-BLKGLD",
+    "title": "Book of Incantations Spell Card Book: Deluxe Tome Edition with 8 Magic Item Cards",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1999,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-deluxe-tome-edition-with-8-magic-item-cards-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/book-of-incantations-spell-card-book-deluxe-tome-edition",
+      "capturedAt": "2026-07-15T05:38:44.148Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-BI-TOME-BRN",
+    "slug": "book-of-incantations-spell-card-book-tome-edition",
+    "sku": "FG-BI-TOME-BRN",
+    "title": "Book of Incantations Spell Card Book: Tome Edition",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-tome-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/book-of-incantations-spell-card-book-tome-edition",
+      "capturedAt": "2026-07-15T05:38:44.148Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-BI-DRUID-BRN",
+    "slug": "book-of-incantations-spell-card-book-druid-edition",
+    "sku": "FG-BI-DRUID-BRN",
+    "title": "Book of Incantations Spell Card Book: Druid Edition",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-druid-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/book-of-incantations-spell-card-book-druid-edition",
+      "capturedAt": "2026-07-15T05:38:44.148Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-BI-DRAGON-BRN",
+    "slug": "book-of-incantations-spell-card-book-dragon-edition",
+    "sku": "FG-BI-DRAGON-BRN",
+    "title": "Book of Incantations Spell Card Book: Dragon Edition",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-dragon-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/book-of-incantations-spell-card-book-dragon-edition",
+      "capturedAt": "2026-07-15T05:38:44.148Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-EX02-01BL",
+    "slug": "exo-tec-toploading-deck-box-80",
+    "sku": "VX-EX02-01BL",
+    "title": "Exo-Tec® Toploading Deck Box 80+",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1699,
+    "images": [
+      "/images/products/exo-tec-toploading-deck-box-80-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "Holds 80+ double-sleeved, 100+ single-sleeved, or 200+ unsleeved cards *Card capacities based on standard 63×88mm trading cards with standard sleeve thickness."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/exo-tec-toploading-deck-box-80",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-EX02-05MBL",
+    "slug": "exo-tec-card-box-450",
+    "sku": "VX-EX02-05MBL",
+    "title": "Exo-Tec® Card Box 450+",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 3699,
+    "images": [
+      "/images/products/exo-tec-card-box-450-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/exo-tec-card-box-450",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-EX02-02MBK",
+    "slug": "exo-tec-sideloading-deck-box-100",
+    "sku": "VX-EX02-02MBK",
+    "title": "Exo-Tec® Sideloading Deck Box 100+",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1999,
+    "images": [
+      "/images/products/exo-tec-sideloading-deck-box-100-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "Holds 100+ double-sleeved, 120+ single-sleeved, or 210+ unsleeved cards* *Card capacities based on standard 63×88mm trading cards with standard sleeve thickness."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/exo-tec-sideloading-deck-box-100",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-ST02-01BK",
+    "slug": "large-deck-box-100-with-150-sleeves",
+    "sku": "VX-ST02-01BK",
+    "title": "Large Deck Box 100+ with 150 Sleeves",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1299,
+    "images": [
+      "/images/products/large-deck-box-100-with-150-sleeves-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Contents": "Includes 150 black card sleeves (67mm x 90mm)• Comes with 1 divider for easy organisation• Made from archival-safe, acid-free non-PVC material"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/large-deck-box-100-with-150-sleeves",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-ST02-00BK",
+    "slug": "small-deck-box-60-with-100-sleeves",
+    "sku": "VX-ST02-00BK",
+    "title": "Small Deck Box 60+ with 100 Sleeves",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 1099,
+    "images": [
+      "/images/products/small-deck-box-60-with-100-sleeves-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Contents": "Includes 100 black card sleeves (67mm x 90mm)• Comes with 1 divider for easy organisation• Made from archival-safe, acid-free non-PVC material"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/small-deck-box-60-with-100-sleeves",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-EX02-04MBK",
+    "slug": "exo-tec-game-box-200",
+    "sku": "VX-EX02-04MBK",
+    "title": "Exo-Tec® Game Box 200+",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 4399,
+    "images": [
+      "/images/products/exo-tec-game-box-200-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "holds:• 100 double-sleeved cards*• 120 single-sleeved cards*• 210 unsleeved cards* Accessories tray holds:• 30 double-sleeved cards*• 40 single-sleeved cards*• 80 unsleeved cards*• 100 card sleeves• 12 spindown life-counters *Card capacities based on standard 63×88mm trading cards with standard sleeve thickness."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/exo-tec-game-box-200",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "VX-EX02-03MBK",
+    "slug": "exo-tec-game-box-100",
+    "sku": "VX-EX02-03MBK",
+    "title": "Exo-Tec® Game Box 100+",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 3399,
+    "images": [
+      "/images/products/exo-tec-game-box-100-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "holds:• 100 double-sleeved cards*• 120 single-sleeved cards*• 210 unsleeved cards* Accessories tray holds:• 30 double-sleeved cards*• 40 single-sleeved cards*• 80 unsleeved cards*• 100 card sleeves• 12 spindown life-counters *Card capacities based on standard 63×88mm trading cards with standard sleeve thickness."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.vaultx.com/products/exo-tec-game-box-100",
+      "capturedAt": "2026-07-15T05:38:41.487Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-TRY-SHRINE-RED",
+    "slug": "character-shrine-rpg-dice-and-miniature-traveling-display-case",
+    "sku": "FG-TRY-SHRINE-RED",
+    "title": "Character Shrine-RPG Dice and Miniature Traveling Display Case",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 4999,
+    "images": [
+      "/images/products/character-shrine-rpg-dice-and-miniature-traveling-display-case-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/character-shrine-rpg-dice-and-miniature-traveling-display-case",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-GTCT-GRIM",
+    "slug": "grim-throne-resin-dice-tower",
+    "sku": "FG-GTCT-GRIM",
+    "title": "Grim Throne Resin Dice Tower",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "dice-accessories",
+    "price": 5999,
+    "images": [
+      "/images/products/grim-throne-resin-dice-tower-1.png"
+    ],
+    "materials": [
+      "Resin"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/grim-throne-resin-dice-tower",
+      "capturedAt": "2026-07-15T05:38:49.055Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-GTCT-WIZARD-BLU",
+    "slug": "blue-wizard-s-tower-dice-tower",
+    "sku": "FG-GTCT-WIZARD-BLU",
+    "title": "Blue Wizard's Tower Dice Tower",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/blue-wizard-s-tower-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "H11.5in x W7in x D7in"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/blue-wizards-tower-dice-tower",
+      "capturedAt": "2026-07-15T05:38:49.055Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-GTCT-WIZARD-RED",
+    "slug": "red-wizard-s-tower-dice-tower",
+    "sku": "FG-GTCT-WIZARD-RED",
+    "title": "Red Wizard's Tower Dice Tower",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/red-wizard-s-tower-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "H11.5in x W7in x D7in"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/red-wizards-tower-dice-tower",
+      "capturedAt": "2026-07-15T05:38:49.055Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "FG-GTCT-DGKP-BLK",
+    "slug": "dragons-keep-dice-tower-black-dragon",
+    "sku": "FG-GTCT-DGKP-BLK",
+    "title": "Dragons Keep Dice Tower - Black Dragon",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/dragons-keep-dice-tower-black-dragon-1.jpeg"
+    ],
+    "materials": [
+      "Resin"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/dragons-keep-dice-tower-black-dragon",
+      "capturedAt": "2026-07-15T05:38:49.055Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT010",
+    "slug": "modular-dice-tower-load",
+    "sku": "DIT010",
+    "title": "Modular Dice Tower - Load",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-load-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Height with Base Simple: 5.85\" (149mm) | Height with Base Side: 7.93\" (201mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-load",
+      "capturedAt": "2026-07-15T04:06:20.193Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT006",
+    "slug": "modular-dice-tower-plinko",
+    "sku": "DIT006",
+    "title": "Modular Dice Tower - Plinko",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-plinko-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-plinko",
+      "capturedAt": "2026-07-15T04:06:23.264Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT007",
+    "slug": "modular-dice-tower-bones",
+    "sku": "DIT007",
+    "title": "Modular Dice Tower - Bones",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-bones-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-bones",
+      "capturedAt": "2026-07-15T04:06:33.929Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT009",
+    "slug": "modular-dice-tower-shame",
+    "sku": "DIT009",
+    "title": "Modular Dice Tower - Shame",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2299,
+    "images": [
+      "/images/products/modular-dice-tower-shame-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-shame",
+      "capturedAt": "2026-07-15T04:06:37.419Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "LDT006",
+    "slug": "legendary-dice-thrower-necromancer-s-fortress",
+    "sku": "LDT006",
+    "title": "Legendary Dice Thrower Necromancer's Fortress",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-necromancer-s-fortress-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.38\" x 5.94\" x 5.00\" (238mm x 151mm x 127mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/legendary-dice-thrower-necromancer-s-fortress",
+      "capturedAt": "2026-07-15T04:06:51.081Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "LDT004",
+    "slug": "legendary-dice-thrower-king-s-castle",
+    "sku": "LDT004",
+    "title": "Legendary Dice Thrower King's Castle",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-king-s-castle-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.38\" x 5.94\" x 6.50\" (238mm x 151mm x 165mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/legendary-dice-thrower-kings-castle",
+      "capturedAt": "2026-07-15T04:06:55.196Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT004",
+    "slug": "modular-dice-tower-ramp",
+    "sku": "DIT004",
+    "title": "Modular Dice Tower - Ramp",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-ramp-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/modular-dice-tower-ramp",
+      "capturedAt": "2026-07-15T04:06:59.833Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "HLD012",
+    "slug": "holiday-dice-tower-stuck-santa",
+    "sku": "HLD012",
+    "title": "Holiday Dice Tower - Stuck Santa",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1499,
+    "images": [
+      "/images/products/holiday-dice-tower-stuck-santa-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "4.84\" x 3\" x 4.72\" (123mm x 77mm x 120mm (Open)) ; 4.84\" x 3\" x 2.36\" (123mm x 77mm x 60mm (Closed))"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/holiday-dice-tower-stuck-santa",
+      "capturedAt": "2026-07-15T04:07:09.724Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "DIT024",
+    "slug": "classic-dice-tower",
+    "sku": "DIT024",
+    "title": "Classic Dice Tower",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1999,
+    "images": [
+      "/images/products/classic-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "3.5\" x 5.5\" x 5.25\" (90mm x 139mm x 133mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/mini-dice-tower-v2",
+      "capturedAt": "2026-07-15T04:07:18.340Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "LDT005",
+    "slug": "legendary-dice-thrower-athena-s-temple",
+    "sku": "LDT005",
+    "title": "Legendary Dice Thrower Athena's Temple",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-athena-s-temple-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.25\" x 6.623\" x 4.63\" (25mm x 168mm x 118mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thebrokentoken.com/collections/dice-towers/products/legendary-dice-thrower-athenas-temple",
+      "capturedAt": "2026-07-15T04:07:28.122Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BF-BFM-CF",
+    "slug": "custom-custom-battle-foam-medium-foam-tray-bfm",
+    "sku": "BF-BFM-CF",
+    "title": "(Custom) Custom Battle Foam Medium Foam Tray (BFM)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 2299,
+    "images": [
+      "/images/products/custom-custom-battle-foam-medium-foam-tray-bfm-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/custom-custom-battle-foam-medium-foam-tray-bfm/",
+      "capturedAt": "2026-07-15T05:39:10.360Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BF-BFS-CF",
+    "slug": "custom-custom-battle-foam-small-foam-tray-bfs",
+    "sku": "BF-BFS-CF",
+    "title": "(Custom) Custom Battle Foam Small Foam Tray (BFS)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 2099,
+    "images": [
+      "/images/products/custom-custom-battle-foam-small-foam-tray-bfs-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/custom-custom-battle-foam-small-foam-tray-bfs/",
+      "capturedAt": "2026-07-15T05:39:13.356Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BF-BFS-PFK3",
+    "slug": "pluck-foam-kit-for-the-p-a-c-k-352-bfs",
+    "sku": "BF-BFS-PFK3",
+    "title": "Pluck Foam Kit for the P.A.C.K. 352 (BFS)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 7899,
+    "images": [
+      "/images/products/pluck-foam-kit-for-the-p-a-c-k-352-bfs-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/pluck-foam-kit-for-the-p-a-c-k-352-bfs/",
+      "capturedAt": "2026-07-15T05:39:32.295Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BF-BFM-44T",
+    "slug": "gen-44-troop-foam-tray-bfm",
+    "sku": "BF-BFM-44T",
+    "title": "(Gen) 44 Troop Foam Tray (BFM)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-44-troop-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/gen-44-troop-foam-tray-bfm/",
+      "capturedAt": "2026-07-15T05:39:50.579Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BF-BFM-15XLM",
+    "slug": "gen-15-x-large-model-foam-tray-bfm",
+    "sku": "BF-BFM-15XLM",
+    "title": "(Gen) 15 X-Large Model Foam Tray (BFM)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-15-x-large-model-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/gen-15-x-large-model-foam-tray-bfm/",
+      "capturedAt": "2026-07-15T05:39:57.740Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "BFM-SMT",
+    "slug": "gen-40-medium-4-large-troop-foam-tray-bfm",
+    "sku": "BFM-SMT",
+    "title": "(Gen) 40 Medium 4 Large Troop Foam Tray (BFM)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-40-medium-4-large-troop-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://us.battlefoam.com/gen-40-medium-4-large-troop-foam-tray-bfm/",
+      "capturedAt": "2026-07-15T05:40:01.259Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AI-CS60-BLU",
+    "slug": "paint-and-ink-storage-case-fits-60-bottles",
+    "sku": "AI-CS60-BLU",
+    "title": "Paint & Ink Storage Case (Fits 60 Bottles)",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 2999,
+    "images": [
+      "/images/products/paint-and-ink-storage-case-fits-60-bottles-1.png"
+    ],
+    "materials": [
+      "Velvet"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://forgedgaming.com/products/paint-ink-storage-case-fits-60-bottles",
+      "capturedAt": "2026-07-15T05:38:53.435Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "TL5043P",
+    "slug": "most-wanted-brush-set",
+    "sku": "TL5043P",
+    "title": "Most Wanted Brush Set",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "miniature-gaming",
+    "price": 2429,
+    "images": [
+      "/images/products/most-wanted-brush-set-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Contents": "3x brushes"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://thearmypainter.com/products/brushes-most-wanted-brush-set-tl5043p",
+      "capturedAt": "2026-07-15T05:42:07.161Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50028",
+    "slug": "game-master-companion-midnight-blue",
+    "sku": "AT-50028",
+    "title": "Game Master Companion - Midnight Blue",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 11999,
+    "images": [
+      "/images/products/game-master-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Inner dimensions: 10 x 22.3 x 30.6 cm (3-9/10 x 8-4/5 x 12 in)."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/game-master-companion-midnight-blue",
+      "capturedAt": "2026-07-15T09:21:38.462Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50011",
+    "slug": "player-companion-iron-grey",
+    "sku": "AT-50011",
+    "title": "Player Companion - Iron Grey",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/player-companion-iron-grey",
+      "capturedAt": "2026-07-15T09:21:38.530Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50014",
+    "slug": "player-companion-blood-red",
+    "sku": "AT-50014",
+    "title": "Player Companion - Blood Red",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-blood-red-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/player-companion-blood-red",
+      "capturedAt": "2026-07-15T09:21:38.539Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50012",
+    "slug": "player-companion-midnight-blue",
+    "sku": "AT-50012",
+    "title": "Player Companion - Midnight Blue",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/player-companion-midnight-blue",
+      "capturedAt": "2026-07-15T09:21:38.545Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50026",
+    "slug": "dice-companion-iron-grey",
+    "sku": "AT-50026",
+    "title": "Dice Companion - Iron Grey",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 4499,
+    "images": [
+      "/images/products/dice-companion-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "15.8 x 20 x 4.8 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/dice-companion-iron-grey",
+      "capturedAt": "2026-07-15T09:21:38.548Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50029",
+    "slug": "dice-companion-midnight-blue",
+    "sku": "AT-50029",
+    "title": "Dice Companion - Midnight Blue",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 4499,
+    "images": [
+      "/images/products/dice-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "15.8 x 20 x 4.8 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/dice-companion-midnight-blue",
+      "capturedAt": "2026-07-15T09:21:38.553Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50018",
+    "slug": "spell-codex-blood-red",
+    "sku": "AT-50018",
+    "title": "Spell Codex - Blood Red",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-blood-red-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/spell-codex-blood-red",
+      "capturedAt": "2026-07-15T09:21:38.577Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50020",
+    "slug": "spell-codex-iron-grey",
+    "sku": "AT-50020",
+    "title": "Spell Codex - Iron Grey",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/spell-codex-iron-grey",
+      "capturedAt": "2026-07-15T09:21:38.578Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50016",
+    "slug": "spell-codex-forest-green",
+    "sku": "AT-50016",
+    "title": "Spell Codex - Forest Green",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-forest-green-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/spell-codex-forest-green",
+      "capturedAt": "2026-07-15T09:21:38.579Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-50019",
+    "slug": "spell-codex-arcane-purple",
+    "sku": "AT-50019",
+    "title": "Spell Codex - Arcane Purple",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-arcane-purple-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/spell-codex-arcane-purple",
+      "capturedAt": "2026-07-15T09:21:38.589Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-36012",
+    "slug": "card-codex-portfolio-160-ashen-white",
+    "sku": "AT-36012",
+    "title": "Card Codex Portfolio 160 - Ashen White",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 2199,
+    "images": [
+      "/images/products/card-codex-portfolio-160-ashen-white-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "Holds up to 160 cards"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/card-codex-portfolio-160-ashen-white",
+      "capturedAt": "2026-07-15T09:21:38.592Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-39331",
+    "slug": "card-codex-portfolio-360-midnight-blue",
+    "sku": "AT-39331",
+    "title": "Card Codex Portfolio 360 - Midnight Blue",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 3199,
+    "images": [
+      "/images/products/card-codex-portfolio-360-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "Holds up to 360 cards"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/card-codex-portfolio-360-midnight-blue",
+      "capturedAt": "2026-07-15T09:21:38.593Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-38212",
+    "slug": "card-codex-zipster-binder-small-ashen-white",
+    "sku": "AT-38212",
+    "title": "Card Codex Zipster Binder - Small - Ashen White",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 2699,
+    "images": [
+      "/images/products/card-codex-zipster-binder-small-ashen-white-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Compatibility": "Holds up to 160 cards"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/card-codex-zipster-binder-small-ashen-white",
+      "capturedAt": "2026-07-15T09:21:38.593Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-10312",
+    "slug": "16-pocket-pages-non-glare-standard-size",
+    "sku": "AT-10312",
+    "title": "16 Pocket Pages - Non-Glare - Standard Size",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 3499,
+    "images": [
+      "/images/products/16-pocket-pages-non-glare-standard-size-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Contents": "50 pages with 16 pockets each"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/16-pocket-pages-non-glare-standard-size",
+      "capturedAt": "2026-07-15T09:21:38.593Z",
+      "status": "temporary-source"
+    }
+  },
+  {
+    "id": "AT-49006",
+    "slug": "nomad-black",
+    "sku": "AT-49006",
+    "title": "Nomad - Black",
+    "description": "Structured product facts are recorded in the product specifications.",
+    "category": "card-game-tools",
+    "price": 5999,
+    "images": [
+      "/images/products/nomad-black-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Contents": "+1/+1 and -1/-1 tokens included"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false,
+    "source": {
+      "url": "https://www.dragonshield.com/products/nomad-black",
+      "capturedAt": "2026-07-15T09:21:38.594Z",
+      "status": "temporary-source"
+    }
   }
 ]

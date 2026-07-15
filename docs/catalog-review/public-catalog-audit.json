@@ -1,0 +1,4594 @@
+[
+  {
+    "id": "4808",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4809",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4811",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4810",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4953",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4700",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4697",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5065",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5051",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as card-game-tools."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5003",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4790",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4788",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4791",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4789",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5056",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5058",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5059",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5061",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5060",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4677",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4679",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4675",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4680",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4743",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4799",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4813",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4674",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4981",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as game-night."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5069",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as game-night."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4854",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "349",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "676",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5054",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "2700",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4746",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4718",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4717",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4236",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "3471",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "1097",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "2942",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "351",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "678",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5037",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "5010",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as miniature-gaming."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "352",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "680",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "Extracted from an explicit numeric measurement in the recorded description."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4269",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "4308",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as rpg-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit material words in the recorded title or description."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT018",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT011",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT013",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT005",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT003",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "derived",
+        "rationale": "Assigned by the deterministic title taxonomy as dice-accessories."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-GTCT-DGJL-BLK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-OUTLNDS",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-LOSTOUT",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-DCTRAY-RVS-RLMMIST",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DCTRAY-PURPLE-ICON",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-19001",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-33706",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-33705",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "CT-TLSS-35PT-100",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-BI-TOME-DLX-BLKGLD",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-BI-TOME-BRN",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-BI-DRUID-BRN",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-BI-DRAGON-BRN",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-EX02-01BL",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-EX02-05MBL",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-EX02-02MBK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-ST02-01BK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-ST02-00BK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-EX02-04MBK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "VX-EX02-03MBK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-TRY-SHRINE-RED",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-GTCT-GRIM",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category dice-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-GTCT-WIZARD-BLU",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-GTCT-WIZARD-RED",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "FG-GTCT-DGKP-BLK",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT010",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT006",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT007",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT009",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "LDT006",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "LDT004",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT004",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "HLD012",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "DIT024",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "LDT005",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BF-BFM-CF",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BF-BFS-CF",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BF-BFS-PFK3",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BF-BFM-44T",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BF-BFM-15XLM",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "BFM-SMT",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AI-CS60-BLU",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "recorded",
+        "rationale": "Preserved from the recorded material fact on the product record."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "TL5043P",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category miniature-gaming recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50028",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50011",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50014",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50012",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category game-night recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50026",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50029",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50018",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50020",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50016",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-50019",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category rpg-accessories recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "recorded",
+        "rationale": "The reviewed Dimensions value is preserved from the recorded structured specification facts; other recorded facts remain internal."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-36012",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-39331",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-38212",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-10312",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "derived",
+        "rationale": "No explicit color was found; the public field remains empty."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  },
+  {
+    "id": "AT-49006",
+    "fields": {
+      "title": {
+        "basis": "recorded",
+        "rationale": "Sanitized from the recorded product title."
+      },
+      "price": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded integer-cent price."
+      },
+      "sku": {
+        "basis": "recorded",
+        "rationale": "Preserved exactly from the recorded SKU."
+      },
+      "category": {
+        "basis": "recorded",
+        "rationale": "Uses the reviewed public-import category card-game-tools recorded on the product record."
+      },
+      "description": {
+        "basis": "derived",
+        "rationale": "Uses the fixed English description for the assigned storefront category."
+      },
+      "materials": {
+        "basis": "derived",
+        "rationale": "No supported material statement was found; the public field remains empty."
+      },
+      "colors": {
+        "basis": "recorded",
+        "rationale": "Extracted from explicit color words in the recorded title."
+      },
+      "specs": {
+        "basis": "derived",
+        "rationale": "No explicit numeric measurement was found; the public field remains empty."
+      },
+      "variants": {
+        "basis": "recorded",
+        "rationale": "Only the three documented color families are consolidated; other records remain without variants."
+      }
+    }
+  }
+]

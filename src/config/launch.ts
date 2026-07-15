@@ -1,11 +1,12 @@
 import type { LaunchConfig } from "@/lib/launch-readiness";
 
 export const launchConfig: LaunchConfig = {
+  privateCandidatePreview: process.env.PRIVATE_CANDIDATE_PREVIEW === "1",
   business: {
     legalName: "",
     tradingName: "Gathertable",
     domain: "",
-    publicLocation: "Colorado, United States",
+    publicLocation: "",
   },
   contact: { supportEmail: "", phone: null },
   commerce: {
@@ -31,4 +32,3 @@ export const launchConfig: LaunchConfig = {
   },
   policyEffectiveDate: "July 13, 2026",
 };
-

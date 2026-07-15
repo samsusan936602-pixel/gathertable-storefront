@@ -1,5 +1,7 @@
 import {describe,expect,it} from "vitest";
-import {products} from "@/lib/products";
+import {getProducts} from "@/lib/products";
+
+const products=await getProducts();
 
 describe("documented catalog variants",()=>{
   it.each([

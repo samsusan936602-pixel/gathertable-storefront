@@ -15,12 +15,12 @@ export const validateCheckout = (details: CheckoutDetails) => checkoutSchema.saf
 
 export type CheckoutTotals = {
   subtotal: number;
-  shipping: number;
+  shipping: number | null;
   total: number;
 };
 
-export function getCheckoutTotals(subtotal: number): CheckoutTotals {
+export function getCheckoutTotals(subtotal: number, shippingQuote: number | null): CheckoutTotals {
   const safeSubtotal = Math.max(0, subtotal);
-  const shipping = safeSubtotal === 0 || safeSubtotal >= 7500 ? 0 : 795;
-  return { subtotal: safeSubtotal, shipping, total: safeSubtotal + shipping };
+  const shipping = shippingQuote === null ? null : Math.max(0, shippingQuote);
+  return { subtotal: safeSubtotal, shipping, total: safeSubtotal + (shipping ?? 0) };
 }

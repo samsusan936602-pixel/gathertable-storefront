@@ -1,6 +1,8 @@
 export type DayRange = { min: number; max: number };
 
 export type LaunchConfig = {
+  /** Local research preview only; never permitted for a production launch. */
+  privateCandidatePreview?: boolean;
   business: { legalName: string; tradingName: string; domain: string; publicLocation: string };
   contact: { supportEmail: string; phone: string | null };
   commerce: { currency: string; checkoutAvailable: boolean; conventionalPaymentAvailable: boolean };
@@ -31,6 +33,8 @@ const present = (value: string) => value.trim().length > 0;
 export function validateLaunchReadiness(config: LaunchConfig): ReadinessIssue[] {
   const issues: ReadinessIssue[] = [];
   const add = (field: string, message: string) => issues.push({ field, message });
+
+  if (config.privateCandidatePreview) add("privateCandidatePreview", "Disable the private candidate preview before launch.");
 
   if (!present(config.business.legalName)) add("business.legalName", "Add the legal business name.");
   if (!present(config.business.tradingName)) add("business.tradingName", "Add the public trading name.");

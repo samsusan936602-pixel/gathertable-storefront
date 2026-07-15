@@ -4,12 +4,18 @@ import Link from "next/link";
 import { List, MagnifyingGlass, ShoppingBag, User, X } from "@phosphor-icons/react";
 import { useState } from "react";
 import { useStore } from "./store-provider";
+import { launchConfig } from "@/config/launch";
+import { formatMoney } from "@/lib/catalog";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const { count, setCartOpen } = useStore();
+  const announcements = [
+    launchConfig.shipping.freeShippingThreshold === null ? null : `Free shipping from ${formatMoney(launchConfig.shipping.freeShippingThreshold * 100)}`,
+    launchConfig.returns.windowDays === null ? null : `${launchConfig.returns.windowDays}-day returns`,
+  ].filter((value): value is string => Boolean(value));
   return <>
-    <div className="announcement">Free US shipping $75+ <span>•</span> 30-day returns</div>
+    {announcements.length > 0 && <div className="announcement">{announcements.map((value, index) => <span key={value}>{index > 0 && " • "}{value}</span>)}</div>}
     <header className="site-header">
       <Link href="/" className="brand" aria-label="Gathertable home"><span className="brand-mark">G</span>GATHERTABLE</Link>
       <button className="icon-button mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">{menuOpen ? <X/> : <List/>}</button>

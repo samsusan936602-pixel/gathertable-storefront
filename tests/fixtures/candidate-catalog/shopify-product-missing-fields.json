@@ -1,0 +1,6 @@
+{
+  "title": "Incomplete tray",
+  "variants": [{ "id": 90, "sku": "", "price": "free", "available": true, "option1": "Default Title" }],
+  "options": [{ "name": "Title", "values": ["Default Title"] }],
+  "images": []
+}

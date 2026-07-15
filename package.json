@@ -10,9 +10,15 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
     "scrape": "tsx scripts/scrape-products.ts",
     "check:consumer-output": "tsx scripts/check-consumer-output.ts out",
-    "check:internal-links": "tsx scripts/check-internal-links.ts out"
+    "check:internal-links": "tsx scripts/check-internal-links.ts out",
+    "candidates:audit": "tsx scripts/audit-candidate-products.ts",
+    "candidates:admit": "tsx scripts/admit-candidate-sources.ts",
+    "check:catalog-integrity": "tsx scripts/check-public-catalog.ts",
+    "check:production-safeguards": "tsx scripts/check-production-safeguards.ts",
+    "verify": "npm test && npm run lint && npm run typecheck && npm run check:catalog-integrity && npm run build && npm run check:production-safeguards"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

@@ -1,0 +1,20 @@
+{
+  "id": 987654321,
+  "title": "Walnut Dice Tray",
+  "body_html": "<p>A folding dice tray with a soft lining.</p>",
+  "vendor": "Tabletop Workshop",
+  "availability": "Ready to ship",
+  "options": [
+    { "name": "Color", "values": ["Forest", "Oxblood"] },
+    { "name": "Size", "values": ["Small", "Large"] }
+  ],
+  "variants": [
+    { "id": 11, "sku": "WDT-F-S", "price": "24.00", "available": true, "option1": "Forest", "option2": "Small" },
+    { "id": 12, "sku": "WDT-F-L", "price": "29.50", "available": false, "option1": "Forest", "option2": "Large" },
+    { "id": 13, "sku": "WDT-O-S", "price": "24.00", "available": true, "option1": "Oxblood", "option2": "Small" }
+  ],
+  "images": [
+    { "id": 201, "src": "https://cdn.shopify.com/s/files/tray-front.jpg", "alt": "Walnut dice tray front", "width": 1600, "height": 1200, "variant_ids": [11, 12] },
+    { "src": "https://cdn.shopify.com/s/files/tray-folded.jpg" }
+  ]
+}

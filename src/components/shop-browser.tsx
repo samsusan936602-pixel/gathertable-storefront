@@ -18,6 +18,9 @@ import {
   type ShopState,
 } from "@/lib/product-discovery";
 import { ProductCard } from "./product-card";
+import { acquireModalIsolation } from "@/lib/modal-isolation";
+
+export { acquireModalIsolation } from "@/lib/modal-isolation";
 
 function useMediaQuery(query: string, onChange?: (matches: boolean) => void) {
   const [matches, setMatches] = useState(false);
@@ -34,45 +37,6 @@ function useMediaQuery(query: string, onChange?: (matches: boolean) => void) {
   }, [query, onChange]);
 
   return matches;
-}
-
-type IsolationRecord = { count: number; inert: boolean; ariaHidden: string | null };
-const isolationOwnership = new WeakMap<HTMLElement, IsolationRecord>();
-
-export function acquireModalIsolation(elements: Iterable<HTMLElement>) {
-  const acquired = Array.from(elements);
-  for (const element of acquired) {
-    const owned = isolationOwnership.get(element);
-    if (owned) {
-      owned.count += 1;
-      continue;
-    }
-    isolationOwnership.set(element, {
-      count: 1,
-      inert: element.hasAttribute("inert"),
-      ariaHidden: element.getAttribute("aria-hidden"),
-    });
-    element.setAttribute("inert", "");
-    element.setAttribute("aria-hidden", "true");
-  }
-
-  return () => {
-    for (const element of acquired) {
-      const owned = isolationOwnership.get(element);
-      if (!owned) continue;
-      owned.count -= 1;
-      if (owned.count > 0) continue;
-      isolationOwnership.delete(element);
-      if (element.hasAttribute("inert")) {
-        if (owned.inert) element.setAttribute("inert", "");
-        else element.removeAttribute("inert");
-      }
-      if (element.getAttribute("aria-hidden") === "true") {
-        if (owned.ariaHidden === null) element.removeAttribute("aria-hidden");
-        else element.setAttribute("aria-hidden", owned.ariaHidden);
-      }
-    }
-  };
 }
 
 function useModalIsolation(active: boolean, modalRef: RefObject<HTMLElement | null>) {
@@ -240,7 +204,7 @@ export function ShopBrowser({ products }: { products: ConsumerProduct[] }) {
         <span>{visible.length} pieces</span>
         <select value={viewState.sort} onChange={(event) => updateState({ sort: event.target.value as ShopSort })} aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
       </div>
-      {visible.length ? <div className="product-grid">{visible.map((product) => <ProductCard product={product} key={product.id}/>)}</div> : <div className="no-results"><h2>No gear found.</h2><p>Try a different category or search.</p></div>}
+      {visible.length ? <div className="product-grid">{visible.map((product, index) => <ProductCard product={product} priority={index === 0} key={product.id}/>)}</div> : <div className="no-results"><h2>No gear found.</h2><p>Try a different category or search.</p></div>}
     </div>
   </div>;
 }

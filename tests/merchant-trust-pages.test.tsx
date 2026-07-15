@@ -11,7 +11,7 @@ describe("merchant trust pages",()=>{
     for(const [name,href] of [["Shop","/shop"],["About","/about"],["Contact","/contact"],["FAQ","/faq"],["Shipping","/policies/shipping"],["Returns & refunds","/policies/returns"],["Privacy","/policies/privacy"],["Terms","/policies/terms"],["Cookie notice","/policies/cookies"],["Accessibility","/policies/accessibility"],["Your privacy choices","/privacy-choices"]]){
       expect(screen.getByRole("link",{name})).toHaveAttribute("href",href);
     }
-    expect(screen.getByText("Colorado, United States")).toBeInTheDocument();
+    expect(document.body).not.toHaveTextContent(/Colorado|United States/i);
     expect(document.body).not.toHaveTextContent(/secure payment|guaranteed approval/i);
   });
   it("provides an honest contact route state",()=>{

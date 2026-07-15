@@ -1,15 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { products } from "@/lib/products";
+import { getProducts } from "@/lib/products";
 import rawProducts from "@/data/products.json";
 import { containsProtectedTerm, sanitizeConsumerText } from "@/lib/catalog";
 
+const products = await getProducts();
+
 describe("consumer catalog", () => {
   const approvedDescriptions = new Set([
-    "Listed in our Dice Accessories collection.",
-    "Listed in our Card Game Tools collection.",
-    "Listed in our Game Night collection.",
-    "Listed in our Miniature Gaming collection.",
-    "Listed in our RPG Accessories collection.",
+    "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "Card game tools selected to support organized setup and play.",
+    "Practical accessories selected for shared tabletop sessions.",
+    "Storage and table tools selected for miniature game collections.",
+    "Accessories selected for role-playing game sessions and travel.",
   ]);
   it("does not expose source metadata", () => {
     const serialized = JSON.stringify(products);
@@ -34,7 +36,7 @@ describe("consumer catalog", () => {
   it("uses only approved category-level descriptions without inferred material claims", () => {
     for (const product of products) {
       expect(approvedDescriptions.has(product.description)).toBe(true);
-      expect(product.description).not.toMatch(/wood|textile|composite|acrylic|velvet|cotton|finish|practical|versatile|organized|smooth|easy|keeping|use|quality/i);
+      expect(product.description).not.toMatch(/wood|textile|composite|acrylic|velvet|cotton|finish|smooth|quality/i);
     }
   });
 

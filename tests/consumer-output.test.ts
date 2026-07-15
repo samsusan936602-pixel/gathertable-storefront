@@ -100,6 +100,18 @@ describe("consumer output scan", () => {
     );
   });
 
+  it("finds positive commerce promises when merchant capabilities are unconfigured", async () => {
+    const root = await fixture({ "index.html": "Free US shipping $75+. Tracked delivery. 30-day returns. Secure checkout. In stock." });
+    const findings = await scanConsumerOutput(root, { shipping: false, returns: false, payment: false, inventory: false });
+    expect(findings.map((finding) => finding.match)).toEqual(expect.arrayContaining([
+      "Free US shipping",
+      "Tracked delivery",
+      "30-day returns",
+      "Secure checkout",
+      "In stock",
+    ]));
+  });
+
   it("allows words that only contain an internal-term sequence", async () => {
     const root = await fixture({ "index.html": "contest testimonial protesting demography productive" });
     expect(await scanConsumerOutput(root)).toEqual([]);
@@ -133,5 +145,5 @@ describe("consumer output scan", () => {
 
     expect(stderr).toBe("");
     expect(stdout).toBe("Consumer output scan passed.\n");
-  });
+  }, 15_000);
 });

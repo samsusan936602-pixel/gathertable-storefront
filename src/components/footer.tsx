@@ -9,5 +9,5 @@ export function Footer(){const email=launchConfig.contact.supportEmail;return <f
     <div><h3>Legal</h3><Link href="/policies/privacy/">Privacy</Link><Link href="/policies/terms/">Terms</Link><Link href="/policies/cookies/">Cookie notice</Link></div>
     <div><h3>Access and choices</h3><Link href="/policies/accessibility/">Accessibility</Link><Link href="/privacy-choices/">Your privacy choices</Link></div>
   </div>
-  <div className="footer-bottom"><strong>{launchConfig.business.tradingName.toUpperCase()}</strong><span>© 2026 {launchConfig.business.tradingName}. All rights reserved.</span><span>{launchConfig.business.publicLocation}</span></div>
+  <div className="footer-bottom"><strong>{launchConfig.business.tradingName.toUpperCase()}</strong><span>© 2026 {launchConfig.business.tradingName}. All rights reserved.</span>{launchConfig.business.publicLocation && <span>{launchConfig.business.publicLocation}</span>}</div>
 </footer>}

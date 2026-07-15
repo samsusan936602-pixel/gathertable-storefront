@@ -24,6 +24,7 @@ describe("customer-facing copy", () => {
   it("saves privacy choices with browser-specific confirmation", async () => {
     const user = userEvent.setup();
     render(<PrivacyChoices />);
+    expect(document.body).not.toHaveTextContent(/Colorado/i);
     expect(screen.getByText("Your choices apply to this browser.")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Save choices" }));
     expect(screen.getByText("Your privacy choices have been saved for this browser.")).toBeInTheDocument();

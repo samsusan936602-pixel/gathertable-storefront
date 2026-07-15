@@ -15,12 +15,14 @@ describe("checkout validation", () => {
 });
 
 describe("checkout totals", () => {
-  it("keeps every empty-cart amount at zero", () => {
-    expect(getCheckoutTotals(0)).toEqual({ subtotal: 0, shipping: 0, total: 0 });
+  it("does not invent shipping before a merchant quote exists", () => {
+    expect(getCheckoutTotals(0, null)).toEqual({ subtotal: 0, shipping: null, total: 0 });
+    expect(getCheckoutTotals(4500, null)).toEqual({ subtotal: 4500, shipping: null, total: 4500 });
   });
 
-  it("preserves standard and free-shipping totals for populated carts", () => {
-    expect(getCheckoutTotals(4500)).toEqual({ subtotal: 4500, shipping: 795, total: 5295 });
-    expect(getCheckoutTotals(7500)).toEqual({ subtotal: 7500, shipping: 0, total: 7500 });
+  it("uses an explicit non-negative merchant quote", () => {
+    expect(getCheckoutTotals(4500, 795)).toEqual({ subtotal: 4500, shipping: 795, total: 5295 });
+    expect(getCheckoutTotals(7500, 0)).toEqual({ subtotal: 7500, shipping: 0, total: 7500 });
+    expect(getCheckoutTotals(4500, -10)).toEqual({ subtotal: 4500, shipping: 0, total: 4500 });
   });
 });

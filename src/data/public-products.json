@@ -1,0 +1,2279 @@
+[
+  {
+    "id": "4808",
+    "slug": "3-in-1-dice-container-with-tray-tower-and-storage",
+    "sku": "4808",
+    "title": "3 in 1 Dice Container with Tray, Tower, and Storage",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 4599,
+    "images": [
+      "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-blue-1.webp",
+      "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-gray-1.webp",
+      "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-purple-1.webp",
+      "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-red-1.webp"
+    ],
+    "materials": [
+      "Polyester velvet",
+      "Velvet",
+      "PU faux leather"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Red"
+    ],
+    "specs": {},
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Blue",
+          "Gray",
+          "Purple",
+          "Red"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "4808",
+        "sku": "4808",
+        "options": {
+          "Color": "Blue"
+        },
+        "price": 4599,
+        "available": true,
+        "image": "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-blue-1.webp"
+      },
+      {
+        "id": "4809",
+        "sku": "4809",
+        "options": {
+          "Color": "Gray"
+        },
+        "price": 4599,
+        "available": true,
+        "image": "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-gray-1.webp"
+      },
+      {
+        "id": "4811",
+        "sku": "4811",
+        "options": {
+          "Color": "Purple"
+        },
+        "price": 4599,
+        "available": true,
+        "image": "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-purple-1.webp"
+      },
+      {
+        "id": "4810",
+        "sku": "4810",
+        "options": {
+          "Color": "Red"
+        },
+        "price": 4599,
+        "available": true,
+        "image": "/images/products/3-in-1-dice-container-with-tray-tower-and-storage-red-1.webp"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "5056",
+    "slug": "magnetic-hexagon-dice-tray",
+    "sku": "5056",
+    "title": "Magnetic Hexagon Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 1282,
+    "images": [
+      "/images/products/magnetic-hexagon-dice-tray-black-1.webp",
+      "/images/products/magnetic-hexagon-dice-tray-brown-1.webp",
+      "/images/products/magnetic-hexagon-dice-tray-cyan-1.webp",
+      "/images/products/magnetic-hexagon-dice-tray-purple-1.webp",
+      "/images/products/magnetic-hexagon-dice-tray-red-1.webp"
+    ],
+    "materials": [
+      "Velvet",
+      "PU faux leather",
+      "Acrylic"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Cyan",
+      "Purple",
+      "Red"
+    ],
+    "specs": {
+      "Dimensions": "6.7-inch"
+    },
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "Brown",
+          "Cyan",
+          "Purple",
+          "Red"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "5056",
+        "sku": "5056",
+        "options": {
+          "Color": "Black"
+        },
+        "price": 1282,
+        "available": true,
+        "image": "/images/products/magnetic-hexagon-dice-tray-black-1.webp"
+      },
+      {
+        "id": "5058",
+        "sku": "5058",
+        "options": {
+          "Color": "Brown"
+        },
+        "price": 1282,
+        "available": true,
+        "image": "/images/products/magnetic-hexagon-dice-tray-brown-1.webp"
+      },
+      {
+        "id": "5059",
+        "sku": "5059",
+        "options": {
+          "Color": "Cyan"
+        },
+        "price": 1282,
+        "available": true,
+        "image": "/images/products/magnetic-hexagon-dice-tray-cyan-1.webp"
+      },
+      {
+        "id": "5061",
+        "sku": "5061",
+        "options": {
+          "Color": "Purple"
+        },
+        "price": 1282,
+        "available": true,
+        "image": "/images/products/magnetic-hexagon-dice-tray-purple-1.webp"
+      },
+      {
+        "id": "5060",
+        "sku": "5060",
+        "options": {
+          "Color": "Red"
+        },
+        "price": 1282,
+        "available": true,
+        "image": "/images/products/magnetic-hexagon-dice-tray-red-1.webp"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "id": "4677",
+    "slug": "set-of-two-folding-hexagon-dice-trays",
+    "sku": "4677",
+    "title": "Set of Two Folding Hexagon Dice Trays",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 1395,
+    "images": [
+      "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-brown-1.webp",
+      "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-cyan-1.webp",
+      "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-red-1.webp",
+      "/images/products/set-of-two-folding-hexagon-dice-trays-dark-green-and-violet-1.webp",
+      "/images/products/set-of-two-folding-hexagon-dice-trays-red-and-royal-blue-1.webp",
+      "/images/products/set-of-two-folding-hexagon-dice-trays-violet-and-sky-blue-1.webp"
+    ],
+    "materials": [
+      "Velvet",
+      "PU faux leather",
+      "Acrylic"
+    ],
+    "colors": [
+      "Black and Brown",
+      "Black and Cyan",
+      "Black and Red",
+      "Dark Green and Violet",
+      "Red and Royal Blue",
+      "Violet and Sky Blue"
+    ],
+    "specs": {
+      "Dimensions": "8-inch"
+    },
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black and Brown",
+          "Black and Cyan",
+          "Black and Red",
+          "Dark Green and Violet",
+          "Red and Royal Blue",
+          "Violet and Sky Blue"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "4677",
+        "sku": "4677",
+        "options": {
+          "Color": "Black and Brown"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-brown-1.webp"
+      },
+      {
+        "id": "4679",
+        "sku": "4679",
+        "options": {
+          "Color": "Black and Cyan"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-cyan-1.webp"
+      },
+      {
+        "id": "4675",
+        "sku": "4675",
+        "options": {
+          "Color": "Black and Red"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-black-and-red-1.webp"
+      },
+      {
+        "id": "4680",
+        "sku": "4680",
+        "options": {
+          "Color": "Dark Green and Violet"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-dark-green-and-violet-1.webp"
+      },
+      {
+        "id": "4743",
+        "sku": "4743",
+        "options": {
+          "Color": "Red and Royal Blue"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-red-and-royal-blue-1.webp"
+      },
+      {
+        "id": "4799",
+        "sku": "4799",
+        "options": {
+          "Color": "Violet and Sky Blue"
+        },
+        "price": 1395,
+        "available": true,
+        "image": "/images/products/set-of-two-folding-hexagon-dice-trays-violet-and-sky-blue-1.webp"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "id": "4953",
+    "slug": "6-piece-character-class-dice-tray-set",
+    "sku": "4953",
+    "title": "6-Piece Character Class Dice Tray Set",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 3499,
+    "images": [
+      "/images/products/6-piece-character-class-dice-tray-set-1.webp"
+    ],
+    "materials": [
+      "Velvet",
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {
+      "Dimensions": "approximately 8 inches wide and 1.75 inches tall"
+    },
+    "options": [],
+    "variants": [],
+    "featured": true
+  },
+  {
+    "id": "4700",
+    "slug": "bamboo-dice-tower-with-tray",
+    "sku": "4700",
+    "title": "Bamboo Dice Tower with Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2599,
+    "images": [
+      "/images/products/bamboo-dice-tower-with-tray-1.webp"
+    ],
+    "materials": [
+      "Bamboo",
+      "Wood"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": true
+  },
+  {
+    "id": "4697",
+    "slug": "campaign-dice-tower",
+    "sku": "4697",
+    "title": "Campaign Dice Tower",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 2045,
+    "images": [
+      "/images/products/campaign-dice-tower-1.webp"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": true
+  },
+  {
+    "id": "5065",
+    "slug": "castle-dice-tower-and-tray-transparent-6-tower-with-etched-battlements",
+    "sku": "5065",
+    "title": "Castle Dice Tower and Tray | Transparent 6\" Tower with Etched Battlements",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2859,
+    "images": [
+      "/images/products/castle-dice-tower-and-tray-transparent-6-tower-with-etched-battlements-1.webp"
+    ],
+    "materials": [],
+    "colors": [
+      "Transparent"
+    ],
+    "specs": {
+      "Dimensions": "6-inch"
+    },
+    "options": [],
+    "variants": [],
+    "featured": true
+  },
+  {
+    "id": "5051",
+    "slug": "dice-box-and-card-case",
+    "sku": "5051",
+    "title": "Dice Box and Card Case",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 4449,
+    "images": [
+      "/images/products/dice-box-and-card-case-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "5003",
+    "slug": "dice-tray-and-storage-case-purple-with-tree-design",
+    "sku": "5003",
+    "title": "Dice Tray and Storage Case - Purple with Tree Design",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4799,
+    "images": [
+      "/images/products/dice-tray-and-storage-case-purple-with-tree-design-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4790",
+    "slug": "dice-tray-and-storage-case-with-eldritch-design",
+    "sku": "4790",
+    "title": "Dice Tray and Storage Case with Eldritch Design",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4699,
+    "images": [
+      "/images/products/dice-tray-and-storage-case-with-eldritch-design-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4788",
+    "slug": "dice-tray-and-storage-case-with-dragon-design",
+    "sku": "4788",
+    "title": "Dice Tray and Storage Case with Dragon Design",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4799,
+    "images": [
+      "/images/products/dice-tray-and-storage-case-with-dragon-design-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4791",
+    "slug": "dice-tray-and-storage-case-with-skull-design",
+    "sku": "4791",
+    "title": "Dice Tray and Storage Case with Skull Design",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4799,
+    "images": [
+      "/images/products/dice-tray-and-storage-case-with-skull-design-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4789",
+    "slug": "dice-tray-and-storage-case-with-wolf-design",
+    "sku": "4789",
+    "title": "Dice Tray and Storage Case with Wolf Design",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4799,
+    "images": [
+      "/images/products/dice-tray-and-storage-case-with-wolf-design-1.webp"
+    ],
+    "materials": [
+      "PU faux leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4813",
+    "slug": "wooden-10-inch-dice-tray",
+    "sku": "4813",
+    "title": "Wooden 10-inch Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 3249,
+    "images": [
+      "/images/products/wooden-10-inch-dice-tray-1.webp"
+    ],
+    "materials": [
+      "Wood"
+    ],
+    "colors": [],
+    "specs": {
+      "Dimensions": "10-inch"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4674",
+    "slug": "wooden-castle-dice-tower-with-tray-dragon-design",
+    "sku": "4674",
+    "title": "Wooden Castle Dice Tower with Tray - Dragon Design",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2418,
+    "images": [
+      "/images/products/wooden-castle-dice-tower-with-tray-dragon-design-1.webp"
+    ],
+    "materials": [
+      "Wood"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4981",
+    "slug": "blank-dry-erase-tokens-100-tokens-in-2-sizes",
+    "sku": "4981",
+    "title": "Blank Dry-Erase Tokens - 100 Tokens in 2 Sizes",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1860,
+    "images": [
+      "/images/products/blank-dry-erase-tokens-100-tokens-in-2-sizes-1.webp"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "1 inch"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "5069",
+    "slug": "blank-dry-erase-tokens-52-tokens-in-3-sizes",
+    "sku": "5069",
+    "title": "Blank Dry-Erase Tokens - 52 Tokens in 3 Sizes",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1525,
+    "images": [
+      "/images/products/blank-dry-erase-tokens-52-tokens-in-3-sizes-1.webp"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4854",
+    "slug": "2-pack-dice-storage-box-with-24-compartments",
+    "sku": "4854",
+    "title": "2-Pack Dice Storage Box with 24 Compartments",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2096,
+    "images": [
+      "/images/products/2-pack-dice-storage-box-with-24-compartments-1.webp"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "349",
+    "slug": "black-velveteen-dice-bag-large",
+    "sku": "349",
+    "title": "Black Velveteen Dice Bag - Large",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 255,
+    "images": [
+      "/images/products/black-velveteen-dice-bag-large-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "676",
+    "slug": "black-velveteen-dice-bag-small",
+    "sku": "676",
+    "title": "Black Velveteen Dice Bag - Small",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 180,
+    "images": [
+      "/images/products/black-velveteen-dice-bag-small-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "specs": {
+      "Dimensions": "4x5 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "5054",
+    "slug": "blue-velveteen-dice-bag-7x5",
+    "sku": "5054",
+    "title": "Blue Velveteen Dice Bag - 7x5",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 255,
+    "images": [
+      "/images/products/blue-velveteen-dice-bag-7x5-1.webp"
+    ],
+    "materials": [
+      "Velveteen",
+      "Velvet"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {
+      "Dimensions": "7x5 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "2700",
+    "slug": "burgundy-velveteen-dice-bag-small",
+    "sku": "2700",
+    "title": "Burgundy Velveteen Dice Bag - Small",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 180,
+    "images": [
+      "/images/products/burgundy-velveteen-dice-bag-small-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Burgundy"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4746",
+    "slug": "dice-storage-case-and-organizer-with-blue-trim",
+    "sku": "4746",
+    "title": "Dice Storage Case and Organizer with Blue Trim",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2395,
+    "images": [
+      "/images/products/dice-storage-case-and-organizer-with-blue-trim-1.webp"
+    ],
+    "materials": [
+      "EVA"
+    ],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4718",
+    "slug": "dice-storage-case-and-organizer-with-green-trim",
+    "sku": "4718",
+    "title": "Dice Storage Case and Organizer with Green Trim",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2395,
+    "images": [
+      "/images/products/dice-storage-case-and-organizer-with-green-trim-1.webp"
+    ],
+    "materials": [
+      "EVA"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4717",
+    "slug": "dice-storage-case-and-organizer-with-red-trim",
+    "sku": "4717",
+    "title": "Dice Storage Case and Organizer with Red Trim",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2395,
+    "images": [
+      "/images/products/dice-storage-case-and-organizer-with-red-trim-1.webp"
+    ],
+    "materials": [
+      "EVA"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4236",
+    "slug": "dice-storage-or-display-box-medium-new-condition",
+    "sku": "4236",
+    "title": "Dice Storage Or Display Box - Medium - New Condition",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 179,
+    "images": [
+      "/images/products/dice-storage-or-display-box-medium-new-condition-1.webp"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {
+      "Dimensions": "2.5 x 1.625 x 1.625 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "3471",
+    "slug": "dice-storage-or-display-box-medium-tall-new-condition",
+    "sku": "3471",
+    "title": "Dice Storage Or Display Box - Medium Tall - New Condition",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 172,
+    "images": [
+      "/images/products/dice-storage-or-display-box-medium-tall-new-condition-1.webp"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {
+      "Dimensions": "1.5 x 1.5 x 2.75 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "1097",
+    "slug": "dice-storage-or-display-box-medium-tall-used-condition",
+    "sku": "1097",
+    "title": "Dice Storage Or Display Box - Medium Tall - Used Condition",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 68,
+    "images": [
+      "/images/products/dice-storage-or-display-box-medium-tall-used-condition-1.webp"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {
+      "Dimensions": "1.5 x 1.5 x 2.75 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "2942",
+    "slug": "gray-velveteen-dice-bag-small",
+    "sku": "2942",
+    "title": "Gray Velveteen Dice Bag - Small",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 180,
+    "images": [
+      "/images/products/gray-velveteen-dice-bag-small-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Gray"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "351",
+    "slug": "green-velveteen-dice-bag-large",
+    "sku": "351",
+    "title": "Green Velveteen Dice Bag - Large",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 255,
+    "images": [
+      "/images/products/green-velveteen-dice-bag-large-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "678",
+    "slug": "green-velveteen-dice-bag-small",
+    "sku": "678",
+    "title": "Green Velveteen Dice Bag - Small",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 180,
+    "images": [
+      "/images/products/green-velveteen-dice-bag-small-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "specs": {
+      "Dimensions": "4x5 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "5037",
+    "slug": "mimic-dice-chest-storage-bag",
+    "sku": "5037",
+    "title": "Mimic Dice Chest Storage Bag",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 3649,
+    "images": [
+      "/images/products/mimic-dice-chest-storage-bag-1.webp"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "5010",
+    "slug": "pro-gaming-travel-bag-blue-compact-rpg-storage-case",
+    "sku": "5010",
+    "title": "Pro Gaming Travel Bag - Blue | Compact RPG Storage Case",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 4895,
+    "images": [
+      "/images/products/pro-gaming-travel-bag-blue-compact-dandd-storage-case-1.webp"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "352",
+    "slug": "red-velveteen-dice-bag-large",
+    "sku": "352",
+    "title": "Red Velveteen Dice Bag - Large",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 255,
+    "images": [
+      "/images/products/red-velveteen-dice-bag-large-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "680",
+    "slug": "red-velveteen-dice-bag-small",
+    "sku": "680",
+    "title": "Red Velveteen Dice Bag - Small",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 180,
+    "images": [
+      "/images/products/red-velveteen-dice-bag-small-1.webp"
+    ],
+    "materials": [
+      "Velveteen"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "specs": {
+      "Dimensions": "4x5 inches"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4269",
+    "slug": "small-cotton-twill-dice-bag-celtic-knot-dragon-design",
+    "sku": "4269",
+    "title": "Small Cotton Twill Dice Bag - Celtic Knot Dragon Design",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 575,
+    "images": [
+      "/images/products/small-cotton-twill-dice-bag-celtic-knot-dragon-design-1.webp"
+    ],
+    "materials": [
+      "Cotton twill"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "4308",
+    "slug": "small-cotton-twill-dice-bag-eldritch-design",
+    "sku": "4308",
+    "title": "Small Cotton Twill Dice Bag - Eldritch Design",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 575,
+    "images": [
+      "/images/products/small-cotton-twill-dice-bag-eldritch-design-1.webp"
+    ],
+    "materials": [
+      "Cotton twill"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT018",
+    "slug": "mini-dice-tower-birdhouse",
+    "sku": "DIT018",
+    "title": "Mini Dice Tower - Birdhouse",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 1799,
+    "images": [
+      "/images/products/mini-dice-tower-birdhouse-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Assembled ready to roll 6.77\" x 7.36\" x 3.38\" (172mm x 187mm x 86mm) | Assembled folded for transport 2.75\" x 7\" x 3.38\" (70mm x 178mm x 86mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT011",
+    "slug": "modular-dice-tower-base-side",
+    "sku": "DIT011",
+    "title": "Modular Dice Tower Base (Side)",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-base-side-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.86\" x 3.16\" x 3.14\" (250mm x 80mm x 79mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT013",
+    "slug": "modular-dice-tower-gears",
+    "sku": "DIT013",
+    "title": "Modular Dice Tower - Gears",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2699,
+    "images": [
+      "/images/products/modular-dice-tower-gears-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 5.54\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT005",
+    "slug": "modular-dice-tower-stair",
+    "sku": "DIT005",
+    "title": "Modular Dice Tower - Stair",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-stair-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 5.72\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT003",
+    "slug": "modular-dice-tower-base-simple",
+    "sku": "DIT003",
+    "title": "Modular Dice Tower Base (Simple)",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-base-simple-1.jpg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "4.23\" x 9.75\" x 3.28\" (107mm x 248mm x 83mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-DGJL-BLK",
+    "slug": "dragon-dice-jail",
+    "sku": "FG-GTCT-DGJL-BLK",
+    "title": "Dragon Dice Jail",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 3499,
+    "images": [
+      "/images/products/dragon-dice-jail-1.jpeg"
+    ],
+    "materials": [
+      "Polystone resin"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-DCTRAY-RVS-OUTLNDS",
+    "slug": "the-outlands-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-OUTLNDS",
+    "title": "The Outlands Reversible Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/the-outlands-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-DCTRAY-RVS-LOSTOUT",
+    "slug": "the-lost-outpost-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-LOSTOUT",
+    "title": "The Lost Outpost Reversible Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/the-lost-outpost-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-DCTRAY-RVS-RLMMIST",
+    "slug": "realm-of-mist-reversible-dice-tray",
+    "sku": "FG-DCTRAY-RVS-RLMMIST",
+    "title": "Realm of Mist Reversible Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2499,
+    "images": [
+      "/images/products/realm-of-mist-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DCTRAY-PURPLE-ICON",
+    "slug": "the-icon-reversible-dice-tray",
+    "sku": "DCTRAY-PURPLE-ICON",
+    "title": "The Icon Reversible Dice Tray",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 2199,
+    "images": [
+      "/images/products/the-icon-reversible-dice-tray-1.jpeg"
+    ],
+    "materials": [
+      "Plastic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-19001",
+    "slug": "strongbox-clear",
+    "sku": "AT-19001",
+    "title": "Strongbox - Clear",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 799,
+    "images": [
+      "/images/products/strongbox-clear-1.png"
+    ],
+    "materials": [
+      "Acrylic"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-33706",
+    "slug": "fortress-2-card-drawers-vertical-black",
+    "sku": "AT-33706",
+    "title": "Fortress - 2-Card Drawers Vertical - Black",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 2499,
+    "images": [
+      "/images/products/fortress-2-card-drawers-vertical-black-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-33705",
+    "slug": "fortress-1-card-drawer-white",
+    "sku": "AT-33705",
+    "title": "Fortress - 1-Card Drawer - White",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/fortress-1-card-drawer-white-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [
+      "White"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "CT-TLSS-35PT-100",
+    "slug": "toploaders-35pt-100-count-with-100-soft-sleeves-premium-quality-ultra-clear-card-sleeves",
+    "sku": "CT-TLSS-35PT-100",
+    "title": "Toploaders 35pt (100 count) with 100 Soft Sleeves - Premium Quality Ultra Clear Card Sleeves",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1099,
+    "images": [
+      "/images/products/toploaders-35pt-100-count-with-100-soft-sleeves-premium-quality-ultra-clear-card-sleeves-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "For standard size trading cards measuring 2-1/2\" x 3-1/2\" and 35pt thickness. Interior trading card sleeve measures 2.7\" wide by 3.8\" tall"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-BI-TOME-DLX-BLKGLD",
+    "slug": "book-of-incantations-spell-card-book-deluxe-tome-edition-with-8-magic-item-cards",
+    "sku": "FG-BI-TOME-DLX-BLKGLD",
+    "title": "Book of Incantations Spell Card Book: Deluxe Tome Edition with 8 Magic Item Cards",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1999,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-deluxe-tome-edition-with-8-magic-item-cards-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-BI-TOME-BRN",
+    "slug": "book-of-incantations-spell-card-book-tome-edition",
+    "sku": "FG-BI-TOME-BRN",
+    "title": "Book of Incantations Spell Card Book: Tome Edition",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-tome-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-BI-DRUID-BRN",
+    "slug": "book-of-incantations-spell-card-book-druid-edition",
+    "sku": "FG-BI-DRUID-BRN",
+    "title": "Book of Incantations Spell Card Book: Druid Edition",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-druid-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-BI-DRAGON-BRN",
+    "slug": "book-of-incantations-spell-card-book-dragon-edition",
+    "sku": "FG-BI-DRAGON-BRN",
+    "title": "Book of Incantations Spell Card Book: Dragon Edition",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1499,
+    "images": [
+      "/images/products/book-of-incantations-spell-card-book-dragon-edition-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-EX02-01BL",
+    "slug": "exo-tec-toploading-deck-box-80",
+    "sku": "VX-EX02-01BL",
+    "title": "Exo-Tec® Toploading Deck Box 80+",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1699,
+    "images": [
+      "/images/products/exo-tec-toploading-deck-box-80-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-EX02-05MBL",
+    "slug": "exo-tec-card-box-450",
+    "sku": "VX-EX02-05MBL",
+    "title": "Exo-Tec® Card Box 450+",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 3699,
+    "images": [
+      "/images/products/exo-tec-card-box-450-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-EX02-02MBK",
+    "slug": "exo-tec-sideloading-deck-box-100",
+    "sku": "VX-EX02-02MBK",
+    "title": "Exo-Tec® Sideloading Deck Box 100+",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1999,
+    "images": [
+      "/images/products/exo-tec-sideloading-deck-box-100-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-ST02-01BK",
+    "slug": "large-deck-box-100-with-150-sleeves",
+    "sku": "VX-ST02-01BK",
+    "title": "Large Deck Box 100+ with 150 Sleeves",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1299,
+    "images": [
+      "/images/products/large-deck-box-100-with-150-sleeves-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-ST02-00BK",
+    "slug": "small-deck-box-60-with-100-sleeves",
+    "sku": "VX-ST02-00BK",
+    "title": "Small Deck Box 60+ with 100 Sleeves",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 1099,
+    "images": [
+      "/images/products/small-deck-box-60-with-100-sleeves-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-EX02-04MBK",
+    "slug": "exo-tec-game-box-200",
+    "sku": "VX-EX02-04MBK",
+    "title": "Exo-Tec® Game Box 200+",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 4399,
+    "images": [
+      "/images/products/exo-tec-game-box-200-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "VX-EX02-03MBK",
+    "slug": "exo-tec-game-box-100",
+    "sku": "VX-EX02-03MBK",
+    "title": "Exo-Tec® Game Box 100+",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 3399,
+    "images": [
+      "/images/products/exo-tec-game-box-100-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-TRY-SHRINE-RED",
+    "slug": "character-shrine-rpg-dice-and-miniature-traveling-display-case",
+    "sku": "FG-TRY-SHRINE-RED",
+    "title": "Character Shrine-RPG Dice and Miniature Traveling Display Case",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 4999,
+    "images": [
+      "/images/products/character-shrine-rpg-dice-and-miniature-traveling-display-case-1.jpeg"
+    ],
+    "materials": [
+      "PU leather"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-GRIM",
+    "slug": "grim-throne-resin-dice-tower",
+    "sku": "FG-GTCT-GRIM",
+    "title": "Grim Throne Resin Dice Tower",
+    "description": "Dice accessories selected to keep rolls contained and tabletop pieces organized.",
+    "category": "dice-accessories",
+    "price": 5999,
+    "images": [
+      "/images/products/grim-throne-resin-dice-tower-1.png"
+    ],
+    "materials": [
+      "Resin"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-WIZARD-BLU",
+    "slug": "blue-wizard-s-tower-dice-tower",
+    "sku": "FG-GTCT-WIZARD-BLU",
+    "title": "Blue Wizard's Tower Dice Tower",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/blue-wizard-s-tower-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {
+      "Dimensions": "H11.5in x W7in x D7in"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-WIZARD-RED",
+    "slug": "red-wizard-s-tower-dice-tower",
+    "sku": "FG-GTCT-WIZARD-RED",
+    "title": "Red Wizard's Tower Dice Tower",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/red-wizard-s-tower-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [
+      "Red"
+    ],
+    "specs": {
+      "Dimensions": "H11.5in x W7in x D7in"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "FG-GTCT-DGKP-BLK",
+    "slug": "dragons-keep-dice-tower-black-dragon",
+    "sku": "FG-GTCT-DGKP-BLK",
+    "title": "Dragons Keep Dice Tower - Black Dragon",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 6499,
+    "images": [
+      "/images/products/dragons-keep-dice-tower-black-dragon-1.jpeg"
+    ],
+    "materials": [
+      "Resin"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT010",
+    "slug": "modular-dice-tower-load",
+    "sku": "DIT010",
+    "title": "Modular Dice Tower - Load",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1099,
+    "images": [
+      "/images/products/modular-dice-tower-load-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Height with Base Simple: 5.85\" (149mm) | Height with Base Side: 7.93\" (201mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT006",
+    "slug": "modular-dice-tower-plinko",
+    "sku": "DIT006",
+    "title": "Modular Dice Tower - Plinko",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-plinko-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT007",
+    "slug": "modular-dice-tower-bones",
+    "sku": "DIT007",
+    "title": "Modular Dice Tower - Bones",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-bones-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT009",
+    "slug": "modular-dice-tower-shame",
+    "sku": "DIT009",
+    "title": "Modular Dice Tower - Shame",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 2299,
+    "images": [
+      "/images/products/modular-dice-tower-shame-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "LDT006",
+    "slug": "legendary-dice-thrower-necromancer-s-fortress",
+    "sku": "LDT006",
+    "title": "Legendary Dice Thrower Necromancer's Fortress",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-necromancer-s-fortress-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.38\" x 5.94\" x 5.00\" (238mm x 151mm x 127mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "LDT004",
+    "slug": "legendary-dice-thrower-king-s-castle",
+    "sku": "LDT004",
+    "title": "Legendary Dice Thrower King's Castle",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-king-s-castle-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.38\" x 5.94\" x 6.50\" (238mm x 151mm x 165mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT004",
+    "slug": "modular-dice-tower-ramp",
+    "sku": "DIT004",
+    "title": "Modular Dice Tower - Ramp",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 2099,
+    "images": [
+      "/images/products/modular-dice-tower-ramp-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "Standalone width 3.94\", depth 3.15\". Height with Base Simple: 9.59\" (253mm) | Height with Base Side: 9.99\" (254mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "HLD012",
+    "slug": "holiday-dice-tower-stuck-santa",
+    "sku": "HLD012",
+    "title": "Holiday Dice Tower - Stuck Santa",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1499,
+    "images": [
+      "/images/products/holiday-dice-tower-stuck-santa-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "4.84\" x 3\" x 4.72\" (123mm x 77mm x 120mm (Open)) ; 4.84\" x 3\" x 2.36\" (123mm x 77mm x 60mm (Closed))"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "DIT024",
+    "slug": "classic-dice-tower",
+    "sku": "DIT024",
+    "title": "Classic Dice Tower",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1999,
+    "images": [
+      "/images/products/classic-dice-tower-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "3.5\" x 5.5\" x 5.25\" (90mm x 139mm x 133mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "LDT005",
+    "slug": "legendary-dice-thrower-athena-s-temple",
+    "sku": "LDT005",
+    "title": "Legendary Dice Thrower Athena's Temple",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 1699,
+    "images": [
+      "/images/products/legendary-dice-thrower-athena-s-temple-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "9.25\" x 6.623\" x 4.63\" (25mm x 168mm x 118mm)"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BF-BFM-CF",
+    "slug": "custom-custom-battle-foam-medium-foam-tray-bfm",
+    "sku": "BF-BFM-CF",
+    "title": "(Custom) Custom Battle Foam Medium Foam Tray (BFM)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2299,
+    "images": [
+      "/images/products/custom-custom-battle-foam-medium-foam-tray-bfm-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BF-BFS-CF",
+    "slug": "custom-custom-battle-foam-small-foam-tray-bfs",
+    "sku": "BF-BFS-CF",
+    "title": "(Custom) Custom Battle Foam Small Foam Tray (BFS)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2099,
+    "images": [
+      "/images/products/custom-custom-battle-foam-small-foam-tray-bfs-1.png"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BF-BFS-PFK3",
+    "slug": "pluck-foam-kit-for-the-p-a-c-k-352-bfs",
+    "sku": "BF-BFS-PFK3",
+    "title": "Pluck Foam Kit for the P.A.C.K. 352 (BFS)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 7899,
+    "images": [
+      "/images/products/pluck-foam-kit-for-the-p-a-c-k-352-bfs-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BF-BFM-44T",
+    "slug": "gen-44-troop-foam-tray-bfm",
+    "sku": "BF-BFM-44T",
+    "title": "(Gen) 44 Troop Foam Tray (BFM)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-44-troop-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BF-BFM-15XLM",
+    "slug": "gen-15-x-large-model-foam-tray-bfm",
+    "sku": "BF-BFM-15XLM",
+    "title": "(Gen) 15 X-Large Model Foam Tray (BFM)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-15-x-large-model-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "BFM-SMT",
+    "slug": "gen-40-medium-4-large-troop-foam-tray-bfm",
+    "sku": "BFM-SMT",
+    "title": "(Gen) 40 Medium 4 Large Troop Foam Tray (BFM)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 1799,
+    "images": [
+      "/images/products/gen-40-medium-4-large-troop-foam-tray-bfm-1.jpeg"
+    ],
+    "materials": [
+      "Foam"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AI-CS60-BLU",
+    "slug": "paint-and-ink-storage-case-fits-60-bottles",
+    "sku": "AI-CS60-BLU",
+    "title": "Paint & Ink Storage Case (Fits 60 Bottles)",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2999,
+    "images": [
+      "/images/products/paint-and-ink-storage-case-fits-60-bottles-1.png"
+    ],
+    "materials": [
+      "Velvet"
+    ],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "TL5043P",
+    "slug": "most-wanted-brush-set",
+    "sku": "TL5043P",
+    "title": "Most Wanted Brush Set",
+    "description": "Storage and table tools selected for miniature game collections.",
+    "category": "miniature-gaming",
+    "price": 2429,
+    "images": [
+      "/images/products/most-wanted-brush-set-1.jpeg"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50028",
+    "slug": "game-master-companion-midnight-blue",
+    "sku": "AT-50028",
+    "title": "Game Master Companion - Midnight Blue",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 11999,
+    "images": [
+      "/images/products/game-master-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {
+      "Dimensions": "Inner dimensions: 10 x 22.3 x 30.6 cm (3-9/10 x 8-4/5 x 12 in)."
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50011",
+    "slug": "player-companion-iron-grey",
+    "sku": "AT-50011",
+    "title": "Player Companion - Iron Grey",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50014",
+    "slug": "player-companion-blood-red",
+    "sku": "AT-50014",
+    "title": "Player Companion - Blood Red",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-blood-red-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Red"
+    ],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50012",
+    "slug": "player-companion-midnight-blue",
+    "sku": "AT-50012",
+    "title": "Player Companion - Midnight Blue",
+    "description": "Practical accessories selected for shared tabletop sessions.",
+    "category": "game-night",
+    "price": 7499,
+    "images": [
+      "/images/products/player-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {
+      "Dimensions": "30 x 31.5 x 5 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50026",
+    "slug": "dice-companion-iron-grey",
+    "sku": "AT-50026",
+    "title": "Dice Companion - Iron Grey",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 4499,
+    "images": [
+      "/images/products/dice-companion-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "15.8 x 20 x 4.8 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50029",
+    "slug": "dice-companion-midnight-blue",
+    "sku": "AT-50029",
+    "title": "Dice Companion - Midnight Blue",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 4499,
+    "images": [
+      "/images/products/dice-companion-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {
+      "Dimensions": "15.8 x 20 x 4.8 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50018",
+    "slug": "spell-codex-blood-red",
+    "sku": "AT-50018",
+    "title": "Spell Codex - Blood Red",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-blood-red-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Red"
+    ],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50020",
+    "slug": "spell-codex-iron-grey",
+    "sku": "AT-50020",
+    "title": "Spell Codex - Iron Grey",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-iron-grey-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50016",
+    "slug": "spell-codex-forest-green",
+    "sku": "AT-50016",
+    "title": "Spell Codex - Forest Green",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-forest-green-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Green"
+    ],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-50019",
+    "slug": "spell-codex-arcane-purple",
+    "sku": "AT-50019",
+    "title": "Spell Codex - Arcane Purple",
+    "description": "Accessories selected for role-playing game sessions and travel.",
+    "category": "rpg-accessories",
+    "price": 2999,
+    "images": [
+      "/images/products/spell-codex-arcane-purple-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Purple"
+    ],
+    "specs": {
+      "Dimensions": "21.7 x 18.8 x 3 cm"
+    },
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-36012",
+    "slug": "card-codex-portfolio-160-ashen-white",
+    "sku": "AT-36012",
+    "title": "Card Codex Portfolio 160 - Ashen White",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 2199,
+    "images": [
+      "/images/products/card-codex-portfolio-160-ashen-white-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "White"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-39331",
+    "slug": "card-codex-portfolio-360-midnight-blue",
+    "sku": "AT-39331",
+    "title": "Card Codex Portfolio 360 - Midnight Blue",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 3199,
+    "images": [
+      "/images/products/card-codex-portfolio-360-midnight-blue-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Blue"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-38212",
+    "slug": "card-codex-zipster-binder-small-ashen-white",
+    "sku": "AT-38212",
+    "title": "Card Codex Zipster Binder - Small - Ashen White",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 2699,
+    "images": [
+      "/images/products/card-codex-zipster-binder-small-ashen-white-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "White"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-10312",
+    "slug": "16-pocket-pages-non-glare-standard-size",
+    "sku": "AT-10312",
+    "title": "16 Pocket Pages - Non-Glare - Standard Size",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 3499,
+    "images": [
+      "/images/products/16-pocket-pages-non-glare-standard-size-1.png"
+    ],
+    "materials": [],
+    "colors": [],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  },
+  {
+    "id": "AT-49006",
+    "slug": "nomad-black",
+    "sku": "AT-49006",
+    "title": "Nomad - Black",
+    "description": "Card game tools selected to support organized setup and play.",
+    "category": "card-game-tools",
+    "price": 5999,
+    "images": [
+      "/images/products/nomad-black-1.png"
+    ],
+    "materials": [],
+    "colors": [
+      "Black"
+    ],
+    "specs": {},
+    "options": [],
+    "variants": [],
+    "featured": false
+  }
+]
