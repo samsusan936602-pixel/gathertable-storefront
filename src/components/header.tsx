@@ -17,7 +17,7 @@ export function Header() {
   return <>
     {announcements.length > 0 && <div className="announcement">{announcements.map((value, index) => <span key={value}>{index > 0 && " • "}{value}</span>)}</div>}
     <header className="site-header">
-      <Link href="/" className="brand" aria-label="Gathertable home"><span className="brand-mark">G</span>GATHERTABLE</Link>
+      <Link href="/" className="brand" aria-label="LEANGEL VONIX home"><span className="brand-mark">L</span>LEANGEL VONIX</Link>
       <button className="icon-button mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">{menuOpen ? <X/> : <List/>}</button>
       <nav className={menuOpen ? "main-nav open" : "main-nav"}>
         <Link href="/shop/">Shop all</Link><Link href="/shop/?category=dice-accessories">Dice</Link><Link href="/shop/?category=card-game-tools">Cards</Link><Link href="/shop/?category=game-night">Organize</Link><Link href="/about/">Our story</Link>

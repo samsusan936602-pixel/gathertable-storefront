@@ -18,7 +18,7 @@ export const policies={
     ["Orders and payment",`${o.checkout} An order is accepted only after payment authorization and order confirmation.`],
     ["Shipping and returns",`${o.processing} ${o.delivery} ${o.returns}`],
     ["Cancellations","Order-change and cancellation requests are handled when operationally possible before dispatch."],
-    ["Intellectual property","Gathertable branding and original site content are protected. Third-party materials remain the property of their owners."],
+    ["Intellectual property","LEANGEL VONIX branding and original site content are protected. Third-party materials remain the property of their owners."],
     ["Acceptable use","You may not interfere with the website, attempt unauthorized access, submit unlawful material, or misuse store content."],
     ["Liability","To the extent permitted by law, liability is limited to losses directly connected to the applicable purchase. Rights that cannot legally be excluded remain unaffected."],
     ["Changes and contact",`These terms may be updated when store operations or legal requirements change. ${o.contact}`],

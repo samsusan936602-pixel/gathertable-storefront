@@ -15,7 +15,7 @@ type TrustConfig = {
 
 async function renderFooterWithTrustConfig({conventionalPaymentAvailable,legalDetails,paymentMethods}:TrustConfig){
   vi.resetModules();
-  vi.doMock("@/config/launch",()=>({launchConfig:{business:{legalName:"LEANGEL VONIX INC",tradingName:"Gathertable",publicLocation:"Salt Lake City, Utah, United States",legalDetails},contact:{supportEmail:"support@gathertable.store",phone:"654-654-9889"},commerce:{conventionalPaymentAvailable,plannedPaymentMethods:paymentMethods}}}));
+  vi.doMock("@/config/launch",()=>({launchConfig:{business:{legalName:"LEANGEL VONIX INC",tradingName:"LEANGEL VONIX",publicLocation:"Salt Lake City, Utah, United States",legalDetails},contact:{supportEmail:"support@gathertable.store",phone:"654-654-9889"},commerce:{conventionalPaymentAvailable,plannedPaymentMethods:paymentMethods}}}));
   const {Footer:ConfiguredFooter}=await import("@/components/footer");
   render(<ConfiguredFooter/>);
 }
@@ -31,6 +31,7 @@ describe("merchant trust pages",()=>{
     render(<Footer/>);
 
     expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--split");
+    expect(screen.getByText("LEANGEL VONIX")).toBeVisible();
 
     for(const text of ["Additional payment options coming soon.","LEANGEL VONIX INC","Corporation / Colorado","Entity ID: 2607071085598B","909 Nocturne Dr, Salt Lake City, UT 84116","654-654-9889"]){
       expect(screen.getByText(text)).toBeVisible();

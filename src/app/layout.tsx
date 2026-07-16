@@ -23,7 +23,7 @@ const sans = localFont({
   display: "swap",
 });
 
-export const metadata: Metadata = { title: { default: "Gathertable — Better nights start at the table", template: "%s · Gathertable" }, description: "Thoughtful accessories for board games, RPGs, cards, and miniature players." };
+export const metadata: Metadata = { title: { default: "LEANGEL VONIX — Better nights start at the table", template: "%s · LEANGEL VONIX" }, description: "Thoughtful accessories for board games, RPGs, cards, and miniature players." };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="en" data-scroll-behavior="smooth"><body className={`${display.variable} ${sans.variable}`}><StoreProvider><Header/><main>{children}</main><Footer/><CartDrawer/><CookieBanner/></StoreProvider></body></html>;

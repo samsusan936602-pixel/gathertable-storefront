@@ -4,7 +4,7 @@ export const launchConfig: LaunchConfig = {
   privateCandidatePreview: process.env.PRIVATE_CANDIDATE_PREVIEW === "1",
   business: {
     legalName: "LEANGEL VONIX INC",
-    tradingName: "Gathertable",
+    tradingName: "LEANGEL VONIX",
     domain: "gathertable.store",
     publicLocation: "Salt Lake City, Utah, United States",
     legalDetails: {
