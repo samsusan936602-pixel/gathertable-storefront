@@ -8,7 +8,7 @@ Update Gathertable's storefront promises and strengthen the footer with a clear,
 
 - Change the central return-window configuration from 30 to 7 days so the announcement bar, homepage benefit, product promise copy, FAQ, and return policy stay consistent.
 - Add a full-width trust band in the footer between the navigation links and the copyright row.
-- Display a payment section with a generic payment/security icon, supported-by-design brand icons for Visa, Mastercard, American Express, PayPal, and Apple Pay, and the explicit copy: `Payment options coming soon.`
+- Display a payment section with a generic payment/security icon and supported-by-design brand icons for Visa, Mastercard, American Express, PayPal, and Apple Pay. Its copy is derived from conventional payment availability: `Additional payment options coming soon.` when enabled, otherwise `Payment options coming soon.`
 - Display the public business details: `LEANGEL VONIX INC`, `Corporation / Colorado`, entity ID `2607071085598B`, `909 Nocturne Dr, Salt Lake City, UT 84116`, and `654-654-9889`.
 - Do not publish any driver's-license or personal identity fields.
 

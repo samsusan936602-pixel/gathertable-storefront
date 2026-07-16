@@ -18,6 +18,7 @@ export function Footer() {
   const paymentMethods = launchConfig.commerce.plannedPaymentMethods ?? [];
   const hasPaymentMethods = paymentMethods.length > 0;
   const hasLegalDetails = Boolean(legalDetails);
+  const paymentDisclosure = launchConfig.commerce.conventionalPaymentAvailable ? "Additional payment options coming soon." : "Payment options coming soon.";
   const trustBandLayout = hasPaymentMethods && hasLegalDetails ? "footer-trust--split" : "footer-trust--single";
 
   return <footer className="footer">
@@ -29,7 +30,7 @@ export function Footer() {
       <div><h3>Access and choices</h3><Link href="/policies/accessibility/">Accessibility</Link><Link href="/privacy-choices/">Your privacy choices</Link></div>
     </div>
     {(hasPaymentMethods || hasLegalDetails) && <section className={`footer-trust ${trustBandLayout}`} aria-label="Payment options and business information">
-      {hasPaymentMethods && <div className="footer-payment-options"><h3><CreditCard aria-hidden="true" />Payment options</h3><p>Payment options coming soon.</p><div className="payment-logo-grid">{paymentMethods.map((method) => { const { label, Icon } = paymentBrandIcons[method]; return <div className="payment-logo-tile" key={method}><Icon role="img" aria-label={label} /></div>; })}</div></div>}
+      {hasPaymentMethods && <div className="footer-payment-options"><h3><CreditCard aria-hidden="true" />Payment options</h3><p>{paymentDisclosure}</p><div className="payment-logo-grid">{paymentMethods.map((method) => { const { label, Icon } = paymentBrandIcons[method]; return <div className="payment-logo-tile" key={method}><Icon role="img" aria-label={label} /></div>; })}</div></div>}
       {hasLegalDetails && legalDetails && <div className="footer-business-details"><strong>{launchConfig.business.legalName}</strong><p>{legalDetails.entityType} / {legalDetails.jurisdiction}</p><p>Entity ID: {legalDetails.entityId}</p><address>{legalDetails.legalAddress}</address>{launchConfig.contact.phone && <a href={`tel:${launchConfig.contact.phone}`}>{launchConfig.contact.phone}</a>}</div>}
     </section>}
     <div className="footer-bottom"><strong>{launchConfig.business.tradingName.toUpperCase()}</strong><span>© 2026 {launchConfig.business.tradingName}. All rights reserved.</span>{launchConfig.business.publicLocation && <span>{launchConfig.business.publicLocation}</span>}</div>
