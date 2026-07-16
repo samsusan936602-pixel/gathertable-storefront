@@ -8,6 +8,8 @@ const services = vi.hoisted(() => ({
   getUser: vi.fn(),
 }));
 
+const catalog = vi.hoisted(() => ({ getProducts: vi.fn() }));
+
 vi.mock("@/server/services", () => ({
   getPaymentService: () => ({ authorize: services.authorize }),
   getOrderService: () => ({ create: services.create }),
@@ -16,6 +18,23 @@ vi.mock("@/server/services", () => ({
 }));
 
 vi.mock("@/server/session", () => ({ getSessionUser: vi.fn().mockResolvedValue(null) }));
+vi.mock("@/lib/products", () => ({ getProducts: catalog.getProducts }));
+
+const product = {
+  id: "tray",
+  slug: "dice-tray",
+  sku: "tray",
+  title: "Dice Tray",
+  description: "A dice tray.",
+  category: "dice-accessories" as const,
+  price: 4500,
+  images: ["/tray.jpg"],
+  materials: [],
+  colors: [],
+  specs: {},
+  options: [{ name: "Color", values: ["Walnut"] }],
+  variants: [{ id: "walnut", sku: "tray-walnut", options: { Color: "Walnut" }, price: 4500, available: true, image: "/tray.jpg" }],
+};
 
 const checkout = {
   email: "alex@example.com",
@@ -25,15 +44,16 @@ const checkout = {
   city: "Denver",
   state: "CO",
   zip: "80202",
-  subtotalCents: 4500,
+  subtotalCents: 1,
   shippingCents: 0,
   card: { name: "Alex Morgan", number: "4111 1111 1111 1111", expMonth: 12, expYear: 2027, cvc: "123" },
-  lines: [{ productId: "tray", variantId: "walnut", title: "Dice Tray", variant: "Walnut", priceCents: 4500, quantity: 1, image: "/tray.jpg" }],
+  lines: [{ productId: "tray", variantId: "walnut", title: "Forged title", variant: "Forged variant", priceCents: 1, quantity: 1, image: "/forged.jpg" }],
 };
 
 describe("POST /api/checkout", () => {
   beforeEach(() => {
     vi.resetAllMocks();
+    catalog.getProducts.mockResolvedValue([product]);
     services.authorize.mockResolvedValue({ status: "succeeded", reference: "payment-1" });
     services.create.mockImplementation(async (input) => ({
       ...input,
@@ -44,7 +64,7 @@ describe("POST /api/checkout", () => {
     services.send.mockResolvedValue({ id: "email-1" });
   });
 
-  it("charges standard shipping when a client forges zero shipping below the threshold", async () => {
+  it("derives the charge from catalog prices when a client forges subtotal and line prices", async () => {
     const response = await POST(new Request("http://localhost/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -53,6 +73,26 @@ describe("POST /api/checkout", () => {
 
     expect(response.status).toBe(201);
     expect(services.authorize).toHaveBeenCalledWith(expect.objectContaining({ amountCents: 5195 }));
-    expect(services.create).toHaveBeenCalledWith(expect.objectContaining({ shippingCents: 695, totalCents: 5195 }));
+    expect(services.create).toHaveBeenCalledWith(expect.objectContaining({
+      subtotalCents: 4500,
+      shippingCents: 695,
+      totalCents: 5195,
+      lines: [expect.objectContaining({ title: "Dice Tray", variant: "Walnut", priceCents: 4500, image: "/tray.jpg" })],
+    }));
+  });
+
+  it.each([
+    ["an unknown product", { productId: "unknown" }],
+    ["an invalid quantity", { quantity: 0 }],
+    ["a quantity too large to persist", { quantity: 2_147_483_648 }],
+  ])("rejects %s", async (_label, lineOverride) => {
+    const response = await POST(new Request("http://localhost/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...checkout, lines: [{ ...checkout.lines[0], ...lineOverride }] }),
+    }));
+
+    expect(response.status).toBe(422);
+    expect(services.authorize).not.toHaveBeenCalled();
   });
 });

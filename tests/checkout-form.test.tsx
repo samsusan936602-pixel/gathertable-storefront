@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CheckoutForm } from "@/components/checkout-form";
 
@@ -23,8 +23,9 @@ describe("CheckoutForm readiness", () => {
     store.subtotal = 0;
     store.hydrated = true;
     store.clear.mockReset();
+    navigation.push.mockReset();
   });
-  afterEach(cleanup);
+  afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
   it("shows only a restoring state before cart hydration", () => {
     store.hydrated = false;
@@ -51,5 +52,34 @@ describe("CheckoutForm readiness", () => {
     expect(screen.getByText("Shipping").parentElement).toHaveTextContent("$6.95");
     expect(screen.getByText("Total").parentElement).toHaveTextContent("$46.94");
     expect(screen.queryByText(/demo|test|production/i)).not.toBeInTheDocument();
+  });
+
+  it("does not send shipping cents from the client", async () => {
+    store.lines = [{ productId: "tray", variantId: "walnut", title: "Dice Tray", variant: "Walnut", price: 3999, quantity: 1, image: "/tray.jpg" }];
+    store.subtotal = 3999;
+    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ order: { orderNumber: "GTH-TEST" } }) });
+    vi.stubGlobal("fetch", fetch);
+    render(<CheckoutForm />);
+
+    const values: Array<[HTMLElement, string]> = [
+      [screen.getByRole("textbox", { name: "Email" }), "alex@example.com"],
+      [screen.getByRole("textbox", { name: "First name" }), "Alex"],
+      [screen.getByRole("textbox", { name: "Last name" }), "Morgan"],
+      [screen.getByRole("textbox", { name: "Address" }), "123 Game Night Ave"],
+      [screen.getByRole("textbox", { name: "City" }), "Denver"],
+      [screen.getByRole("textbox", { name: "State" }), "CO"],
+      [screen.getByRole("textbox", { name: "ZIP" }), "80202"],
+      [screen.getByRole("textbox", { name: "Name on card" }), "Alex Morgan"],
+      [screen.getByRole("textbox", { name: "Card number" }), "4111 1111 1111 1111"],
+      [screen.getByRole("spinbutton", { name: "Month" }), "12"],
+      [screen.getByRole("spinbutton", { name: "Year" }), "2027"],
+      [screen.getByRole("textbox", { name: "CVC" }), "123"],
+    ];
+    values.forEach(([input, value]) => fireEvent.change(input, { target: { value } }));
+    fireEvent.submit(screen.getByRole("button", { name: "Place order" }).closest("form")!);
+
+    expect(fetch).toHaveBeenCalledOnce();
+    const [, request] = fetch.mock.calls[0];
+    expect(JSON.parse(request.body)).not.toHaveProperty("shippingCents");
   });
 });

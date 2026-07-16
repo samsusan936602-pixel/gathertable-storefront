@@ -2,9 +2,42 @@ import { NextResponse } from "next/server";
 import { checkoutSchema } from "@/lib/checkout";
 import { calculateShippingCents } from "@/lib/shipping";
 import { launchConfig } from "@/config/launch";
+import { getProducts } from "@/lib/products";
 import { getPaymentService, getOrderService, getEmailService, getAuthService, } from "@/server/services";
-import { paymentCardSchema } from "@/server/services/types";
+import { paymentCardSchema, type OrderLineInput } from "@/server/services/types";
 import { getSessionUser } from "@/server/session";
+import type { ConsumerProduct } from "@/types/catalog";
+
+const MAX_PERSISTED_CENTS = 2_147_483_647;
+const validPersistedInt = (value: number) => Number.isSafeInteger(value) && value >= 0 && value <= MAX_PERSISTED_CENTS;
+
+function resolveOrderLines(lines: unknown, products: ConsumerProduct[]): OrderLineInput[] | null {
+  if (!Array.isArray(lines) || lines.length === 0) return null;
+
+  const resolved: OrderLineInput[] = [];
+  for (const line of lines) {
+    if (!line || typeof line !== "object") return null;
+    const { productId, variantId, quantity } = line as { productId?: unknown; variantId?: unknown; quantity?: unknown };
+    if (typeof productId !== "string" || typeof variantId !== "string" || typeof quantity !== "number" || !Number.isSafeInteger(quantity) || quantity < 1 || quantity > MAX_PERSISTED_CENTS) return null;
+
+    const product = products.find((item) => item.id === productId);
+    const variant = product?.variants.find((item) => item.id === variantId && item.available);
+    const image = variant?.image ?? product?.images[0];
+    if (!product || !variant || !image || !validPersistedInt(variant.price) || !validPersistedInt(variant.price * quantity)) return null;
+
+    resolved.push({
+      productId: product.id,
+      variantId: variant.id,
+      title: product.title,
+      variant: product.options.map((option) => variant.options[option.name]).filter(Boolean).join(" / ") || "Item",
+      priceCents: variant.price,
+      quantity,
+      image,
+    });
+  }
+
+  return resolved;
+}
 
 export async function POST(request: Request) {
   const body = await request.json();
@@ -23,9 +56,17 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Cart is empty." }, { status: 400 });
   }
 
-  const subtotalCents = Math.round(body.subtotalCents ?? 0);
+  const lines = resolveOrderLines(body.lines, await getProducts());
+  if (!lines) {
+    return NextResponse.json({ error: "Cart contains invalid items." }, { status: 422 });
+  }
+
+  const subtotalCents = lines.reduce((total, line) => total + line.priceCents * line.quantity, 0);
   const shippingCents = calculateShippingCents(subtotalCents, launchConfig.shipping);
   const totalCents = subtotalCents + shippingCents;
+  if (!validPersistedInt(subtotalCents) || !validPersistedInt(shippingCents) || !validPersistedInt(totalCents)) {
+    return NextResponse.json({ error: "Cart total is invalid." }, { status: 422 });
+  }
 
   const payment = await getPaymentService().authorize({
     amountCents: totalCents,
@@ -56,7 +97,7 @@ export async function POST(request: Request) {
     currency: "USD",
     paymentRef: payment.reference,
     userId: user?.id,
-    lines: body.lines,
+    lines,
   });
 
   await getEmailService().send({

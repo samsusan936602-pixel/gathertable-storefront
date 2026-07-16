@@ -34,7 +34,6 @@ export function CheckoutForm() {
         state: form.get("state") as string,
         zip: form.get("zip") as string,
         subtotalCents: subtotal,
-        shippingCents: shipping,
         card: {
           name: form.get("cardName") as string,
           number: form.get("cardNumber") as string,
@@ -70,7 +69,7 @@ export function CheckoutForm() {
       setSuccess(true);
       router.push(`/order/${data.order.orderNumber}/`);
     },
-    [lines, subtotal, shipping, clear, router],
+    [lines, subtotal, clear, router],
   );
 
   if (!hydrated) {
