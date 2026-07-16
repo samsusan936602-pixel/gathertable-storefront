@@ -1,4 +1,4 @@
-import { CreditCard } from "@phosphor-icons/react";
+import { CreditCard } from "@phosphor-icons/react/dist/ssr";
 import { FaCcAmex, FaCcApplePay, FaCcMastercard, FaCcPaypal, FaCcVisa } from "react-icons/fa";
 import Link from "next/link";
 import { launchConfig } from "@/config/launch";
