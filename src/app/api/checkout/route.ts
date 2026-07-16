@@ -106,5 +106,8 @@ export async function POST(request: Request) {
     body: `Thank you for your order ${order.orderNumber}! Your total is $${(order.totalCents / 100).toFixed(2)}.`,
   });
 
-  return NextResponse.json({ order }, { status: 201 });
+  return NextResponse.json({
+    order: { orderNumber: order.orderNumber },
+    viewerCanAccessOrder: Boolean(user),
+  }, { status: 201 });
 }

@@ -10,20 +10,7 @@ type Props = { params: Promise<{ orderNumber: string }> };
 export default async function OrderConfirmationPage({ params }: Props) {
   const { orderNumber } = await params;
   const session = await getSessionUser();
-  if (!session) {
-    const order = await getOrderService().getByNumber(orderNumber);
-    if (!order) notFound();
-
-    return (
-      <section className="order-confirmation">
-        <CheckCircle aria-hidden="true" size={48} />
-        <p className="eyebrow">Order confirmed</p>
-        <h1>Thank you for your order!</h1>
-        <p className="order-number">Order <strong>{order.orderNumber}</strong></p>
-        <p className="confirmation-note">Check your email for details or use Track order.</p>
-      </section>
-    );
-  }
+  if (!session) notFound();
 
   const order = await getOrderService().getByNumberForUser(orderNumber, session.userId);
   if (!order) notFound();

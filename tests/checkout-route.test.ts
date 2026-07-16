@@ -7,6 +7,7 @@ const services = vi.hoisted(() => ({
   send: vi.fn(),
   getUser: vi.fn(),
 }));
+const session = vi.hoisted(() => ({ getSessionUser: vi.fn() }));
 
 const catalog = vi.hoisted(() => ({ getProducts: vi.fn() }));
 
@@ -17,7 +18,7 @@ vi.mock("@/server/services", () => ({
   getAuthService: () => ({ getUser: services.getUser }),
 }));
 
-vi.mock("@/server/session", () => ({ getSessionUser: vi.fn().mockResolvedValue(null) }));
+vi.mock("@/server/session", () => ({ getSessionUser: session.getSessionUser }));
 vi.mock("@/lib/products", () => ({ getProducts: catalog.getProducts }));
 
 const product = {
@@ -62,6 +63,21 @@ describe("POST /api/checkout", () => {
       createdAt: "2026-07-16T00:00:00.000Z",
     }));
     services.send.mockResolvedValue({ id: "email-1" });
+    session.getSessionUser.mockResolvedValue(null);
+  });
+
+  it("only marks an order page accessible when checkout has a valid signed-in buyer", async () => {
+    session.getSessionUser.mockResolvedValue({ userId: "user-1", email: "alex@example.com" });
+    services.getUser.mockResolvedValue({ id: "user-1", email: "alex@example.com", firstName: "Alex", lastName: "Morgan" });
+
+    const response = await POST(new Request("http://localhost/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(checkout),
+    }));
+
+    expect(response.status).toBe(201);
+    expect(await response.json()).toEqual({ order: { orderNumber: "GTH-TEST" }, viewerCanAccessOrder: true });
   });
 
   it("derives the charge from catalog prices when a client forges subtotal and line prices", async () => {

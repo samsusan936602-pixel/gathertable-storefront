@@ -57,7 +57,7 @@ describe("CheckoutForm readiness", () => {
   it("does not send shipping cents from the client", async () => {
     store.lines = [{ productId: "tray", variantId: "walnut", title: "Dice Tray", variant: "Walnut", price: 3999, quantity: 1, image: "/tray.jpg" }];
     store.subtotal = 3999;
-    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ order: { orderNumber: "GTH-TEST" } }) });
+    const fetch = vi.fn().mockResolvedValue({ ok: true, json: async () => ({ order: { orderNumber: "GTH-TEST" }, viewerCanAccessOrder: false }) });
     vi.stubGlobal("fetch", fetch);
     render(<CheckoutForm />);
 
@@ -81,5 +81,32 @@ describe("CheckoutForm readiness", () => {
     expect(fetch).toHaveBeenCalledOnce();
     const [, request] = fetch.mock.calls[0];
     expect(JSON.parse(request.body)).not.toHaveProperty("shippingCents");
+    await vi.waitFor(() => expect(navigation.push).toHaveBeenCalledWith("/order/received/"));
+  });
+
+  it("takes an authenticated buyer to their owner-scoped order confirmation", async () => {
+    store.lines = [{ productId: "tray", variantId: "walnut", title: "Dice Tray", variant: "Walnut", price: 3999, quantity: 1, image: "/tray.jpg" }];
+    store.subtotal = 3999;
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: true, json: async () => ({ order: { orderNumber: "GTH-TEST" }, viewerCanAccessOrder: true }) }));
+    render(<CheckoutForm />);
+
+    const values: Array<[HTMLElement, string]> = [
+      [screen.getByRole("textbox", { name: "Email" }), "alex@example.com"],
+      [screen.getByRole("textbox", { name: "First name" }), "Alex"],
+      [screen.getByRole("textbox", { name: "Last name" }), "Morgan"],
+      [screen.getByRole("textbox", { name: "Address" }), "123 Game Night Ave"],
+      [screen.getByRole("textbox", { name: "City" }), "Denver"],
+      [screen.getByRole("textbox", { name: "State" }), "CO"],
+      [screen.getByRole("textbox", { name: "ZIP" }), "80202"],
+      [screen.getByRole("textbox", { name: "Name on card" }), "Alex Morgan"],
+      [screen.getByRole("textbox", { name: "Card number" }), "4111 1111 1111 1111"],
+      [screen.getByRole("spinbutton", { name: "Month" }), "12"],
+      [screen.getByRole("spinbutton", { name: "Year" }), "2027"],
+      [screen.getByRole("textbox", { name: "CVC" }), "123"],
+    ];
+    values.forEach(([input, value]) => fireEvent.change(input, { target: { value } }));
+    fireEvent.submit(screen.getByRole("button", { name: "Place order" }).closest("form")!);
+
+    await vi.waitFor(() => expect(navigation.push).toHaveBeenCalledWith("/order/GTH-TEST/"));
   });
 });

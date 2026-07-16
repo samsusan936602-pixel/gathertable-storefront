@@ -67,7 +67,11 @@ export function CheckoutForm() {
 
       clear();
       setSuccess(true);
-      router.push(`/order/${data.order.orderNumber}/`);
+      if (data.viewerCanAccessOrder && data.order?.orderNumber) {
+        router.push(`/order/${data.order.orderNumber}/`);
+      } else {
+        router.push("/order/received/");
+      }
     },
     [lines, subtotal, clear, router],
   );
