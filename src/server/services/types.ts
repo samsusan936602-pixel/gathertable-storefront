@@ -117,8 +117,16 @@ export type OrderSummary = {
   lines: OrderLineInput[];
 };
 
+export const orderHelpLookupSchema = z.object({
+  orderNumber: z.string().trim().min(1, "Order number is required").max(64),
+  email: z.string().trim().email("Enter a valid email"),
+});
+export type OrderHelpLookup = z.infer<typeof orderHelpLookupSchema>;
+
 export interface OrderService {
   create(input: OrderInput): Promise<OrderSummary>;
   getByNumber(orderNumber: string): Promise<OrderSummary | null>;
+  getByNumberAndEmail(orderNumber: string, email: string): Promise<OrderSummary | null>;
+  getByNumberForUser(orderNumber: string, userId: string): Promise<OrderSummary | null>;
   listForUser(userId: string): Promise<OrderSummary[]>;
 }

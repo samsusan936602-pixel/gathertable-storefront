@@ -102,6 +102,32 @@ export class PrismaOrderService implements OrderService {
     return record ? toSummary(record) : null;
   }
 
+  async getByNumberAndEmail(orderNumber: string, email: string): Promise<OrderSummary | null> {
+    const matches = await prisma.$queryRaw<Array<{ id: string }>>`
+      SELECT id
+      FROM "Order"
+      WHERE LOWER(orderNumber) = LOWER(${orderNumber})
+        AND LOWER(email) = LOWER(${email})
+      LIMIT 1
+    `;
+    const id = matches[0]?.id;
+    if (!id) return null;
+
+    const record = await prisma.order.findUnique({
+      where: { id },
+      include: { items: true },
+    });
+    return record ? toSummary(record) : null;
+  }
+
+  async getByNumberForUser(orderNumber: string, userId: string): Promise<OrderSummary | null> {
+    const record = await prisma.order.findFirst({
+      where: { orderNumber, userId },
+      include: { items: true },
+    });
+    return record ? toSummary(record) : null;
+  }
+
   async listForUser(userId: string): Promise<OrderSummary[]> {
     const records = await prisma.order.findMany({
       where: { userId },
