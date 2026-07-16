@@ -26,3 +26,4 @@ body{--display:var(--font-display);--sans:var(--font-sans);}
 @media(max-width:760px){.footer-trust{grid-template-columns:1fr;gap:30px}.payment-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.footer-business-details{text-align:left;align-items:flex-start}}
 .product-meta h3{font-size:clamp(21px,1.35vw,25px)}.product-card-footer strong{font-size:22px}
 @media(max-width:640px){.product-meta{min-height:176px}.product-meta h3{min-height:3.45em;font-size:16px;-webkit-line-clamp:3}.product-card-footer strong{font-size:17px}}
+.order-help-page form{display:grid;gap:8px}.order-help-page .button{margin-top:10px}.order-help-result{min-height:1px;margin-top:24px;padding:0 4px}.order-help-result h2{font:500 34px var(--display);margin:8px 0}.order-help-result p{color:var(--muted)}

@@ -22,7 +22,7 @@ async function renderFooterWithTrustConfig({conventionalPaymentAvailable,legalDe
 describe("merchant trust pages",()=>{
   it("links every required store and policy destination",()=>{
     render(<Footer/>);
-    for(const [name,href] of [["Shop all","/shop"],["Dice","/shop?category=dice-accessories"],["Cards","/shop?category=card-game-tools"],["Organize","/shop?category=game-night"],["Our story","/about"],["Contact","/contact"],["FAQ","/faq"],["Shipping","/policies/shipping"],["Returns & refunds","/policies/returns"],["Privacy","/policies/privacy"],["Terms","/policies/terms"],["Cookie notice","/policies/cookies"],["Accessibility","/policies/accessibility"],["Your privacy choices","/privacy-choices"]]){
+    for(const [name,href] of [["Shop all","/shop"],["Dice","/shop?category=dice-accessories"],["Cards","/shop?category=card-game-tools"],["Organize","/shop?category=game-night"],["Our story","/about"],["Contact","/contact"],["FAQ","/faq"],["Shipping","/policies/shipping"],["Returns & refunds","/policies/returns"],["My orders","/orders"],["Track order","/track-order"],["Cancel order","/cancel-order"],["Privacy","/policies/privacy"],["Terms","/policies/terms"],["Cookie notice","/policies/cookies"],["Accessibility","/policies/accessibility"],["Your privacy choices","/privacy-choices"]]){
       expect(screen.getByRole("link",{name})).toHaveAttribute("href",href);
     }
     expect(document.body).not.toHaveTextContent(/secure payment|guaranteed approval/i);
