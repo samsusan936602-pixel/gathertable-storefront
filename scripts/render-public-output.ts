@@ -16,8 +16,8 @@ import { policies } from "../src/lib/policies";
 const PORT = 3971;
 const ROOT = path.resolve("output/public-scan");
 
-function publicRoutes(): string[] {
-  const fixed = ["/", "/shop/", "/about/", "/faq/", "/contact/", "/account/", "/checkout/", "/privacy-choices/"];
+export function publicRoutes(): string[] {
+  const fixed = ["/", "/shop/", "/about/", "/faq/", "/contact/", "/account/", "/checkout/", "/orders/", "/track-order/", "/cancel-order/", "/privacy-choices/"];
   const products = (publicProducts as Array<{ slug: string }>).map((product) => `/product/${product.slug}/`);
   const policyPages = Object.keys(policies).map((slug) => `/policies/${slug}/`);
   return [...fixed, ...policyPages, ...products];
