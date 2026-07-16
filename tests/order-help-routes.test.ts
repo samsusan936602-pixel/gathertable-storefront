@@ -66,11 +66,11 @@ describe("order-help APIs", () => {
     const response = await trackOrder(post("/api/orders/track", { orderNumber: "gth-123", email: "ALEX@example.com" }));
 
     expect(response.status).toBe(200);
-    expect(await response.json()).toEqual({
+    expect(await response.json()).toEqual({ order: {
       orderNumber: "GTH-123",
       status: "confirmed",
       shippingMethod: "standard",
-    });
+    } });
     expect(services.getByNumberAndEmail).toHaveBeenCalledWith("gth-123", "ALEX@example.com");
   });
 
@@ -80,8 +80,8 @@ describe("order-help APIs", () => {
 
     const response = await cancelOrder(post("/api/orders/cancel", { orderNumber: "GTH-123", email: "alex@example.com" }));
 
-    expect(response.status).toBe(202);
-    expect(await response.json()).toEqual({ message: "Cancellation request received." });
+    expect(response.status).toBe(201);
+    expect(await response.json()).toEqual({ message: "Cancellation request received. Customer care will confirm whether the order can be cancelled." });
     expect(services.submit).toHaveBeenCalledWith({
       name: "Alex Morgan",
       email: "alex@example.com",
@@ -98,6 +98,20 @@ describe("order-help APIs", () => {
     expect(response.status).toBe(404);
     expect(await response.json()).toEqual({ error: "Order not found." });
     expect(services.submit).not.toHaveBeenCalled();
+  });
+
+  it.each([
+    ["tracking", trackOrder, "/api/orders/track"],
+    ["cancellation", cancelOrder, "/api/orders/cancel"],
+  ])("returns a controlled validation response for malformed %s JSON", async (_label, handler, path) => {
+    const response = await handler(new Request(`http://localhost${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{",
+    }));
+
+    expect(response.status).toBe(422);
+    expect(await response.json()).toEqual({ error: "Invalid request body." });
   });
 
   it("denies an unauthenticated request for an order", async () => {
