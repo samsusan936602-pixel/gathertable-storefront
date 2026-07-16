@@ -8,8 +8,9 @@ Make shipping charges, checkout totals, shipping disclosures, and customer-care 
 
 - Standard shipping is $6.95 for United States orders below $75.00; orders at or above $75.00 receive free Standard shipping.
 - The server calculates shipping from the merchandise subtotal. The browser may show an estimate but must not determine the charged amount.
-- Shipping estimates remain 1–3 business days for processing plus 3–7 business days after dispatch, limited to the United States.
-- The shipping policy will disclose the configured delivery terms, checkout fees, address-change request window, tracking notice, delay/cancellation rights, missing-parcel contact route, and the lack of international shipping.
+- Shipping estimates remain 1-3 business days for processing plus 3-7 business days after dispatch, limited to the United States.
+- The shipping policy will disclose the configured delivery terms, checkout fees, that address-change requests must be made promptly and are not assured after processing begins, delay/cancellation rights, missing-parcel contact route, and the lack of international shipping.
+- Carrier tracking is not configured. The policy and Track order page will state that customers can check order status, while a shipment tracking number is unavailable until a carrier integration is connected.
 - "Track order" accepts an order number and the email used for that order, then returns only status, shipping method, and the configured delivery estimate. It never returns addresses, line items, payment data, or another customer's order information.
 - "Cancel order" validates the same order-number/email pair and creates a customer-service cancellation request. It does not claim that the order was cancelled or refunded because payment reversal and fulfillment cancellation are not configured.
 - The existing unauthenticated order-number API will no longer disclose full order records. Signed-in customers retain access through My orders.
