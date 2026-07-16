@@ -1,6 +1,7 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { Footer } from "@/components/footer";
+import { launchConfig } from "@/config/launch";
 import ContactPage from "@/app/contact/page";
 import FaqPage from "@/app/faq/page";
 
@@ -12,6 +13,31 @@ describe("merchant trust pages",()=>{
       expect(screen.getByRole("link",{name})).toHaveAttribute("href",href);
     }
     expect(document.body).not.toHaveTextContent(/secure payment|guaranteed approval/i);
+  });
+  it("shows forthcoming payment options and verified business details",()=>{
+    render(<Footer/>);
+
+    for(const text of ["Payment options coming soon.","LEANGEL VONIX INC","Corporation / Colorado","Entity ID: 2607071085598B","909 Nocturne Dr, Salt Lake City, UT 84116","654-654-9889"]){
+      expect(screen.getByText(text)).toBeVisible();
+    }
+    for(const name of ["Visa","Mastercard","American Express","PayPal","Apple Pay"]){
+      expect(screen.getByRole("img",{name})).toBeInTheDocument();
+    }
+    expect(document.body).not.toHaveTextContent(/secure payment|accepted payment methods|guaranteed approval/i);
+  });
+  it("omits the trust band when no optional trust details are configured",()=>{
+    const legalDetails=launchConfig.business.legalDetails;
+    const plannedPaymentMethods=launchConfig.commerce.plannedPaymentMethods;
+    launchConfig.business.legalDetails=undefined;
+    launchConfig.commerce.plannedPaymentMethods=undefined;
+
+    try{
+      render(<Footer/>);
+      expect(screen.queryByLabelText("Payment options and business information")).not.toBeInTheDocument();
+    }finally{
+      launchConfig.business.legalDetails=legalDetails;
+      launchConfig.commerce.plannedPaymentMethods=plannedPaymentMethods;
+    }
   });
   it("provides an honest contact route state",()=>{
     render(<ContactPage/>);

@@ -11,6 +11,7 @@ describe("configured merchant claims", () => {
     render(<StoreProvider><Header/>{await Home()}</StoreProvider>);
 
     expect(screen.getAllByText(/Free shipping from \$75\.00/).length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText(/30-day returns/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText(/7-day returns/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.queryByText(/30-day returns/)).not.toBeInTheDocument();
   });
 });

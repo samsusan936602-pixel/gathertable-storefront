@@ -1,11 +1,23 @@
 export type DayRange = { min: number; max: number };
+export type PlannedPaymentMethod = "visa" | "mastercard" | "american-express" | "paypal" | "apple-pay";
 
 export type LaunchConfig = {
   /** Local research preview only; never permitted for a production launch. */
   privateCandidatePreview?: boolean;
-  business: { legalName: string; tradingName: string; domain: string; publicLocation: string };
+  business: {
+    legalName: string;
+    tradingName: string;
+    domain: string;
+    publicLocation: string;
+    legalDetails?: { entityType: string; jurisdiction: string; entityId: string; legalAddress: string };
+  };
   contact: { supportEmail: string; phone: string | null };
-  commerce: { currency: string; checkoutAvailable: boolean; conventionalPaymentAvailable: boolean };
+  commerce: {
+    currency: string;
+    checkoutAvailable: boolean;
+    conventionalPaymentAvailable: boolean;
+    plannedPaymentMethods?: PlannedPaymentMethod[];
+  };
   shipping: {
     destinations: string[];
     processingBusinessDays: DayRange | null;
