@@ -22,6 +22,7 @@ describe("store operations",()=>{
     expect(copy.refunds).toBe("Approved refunds are returned to the original payment method within 5–10 business days.");
     expect(copy.contact).toBe("Contact support@gathertable.example for customer service.");
     expect(copy.checkout).toBe("Online checkout is available.");
+    expect(copy.shippingCharges).toBe("Standard shipping is $6.95 for orders below $75.00. Orders of $75.00 or more receive free Standard shipping.");
   });
 
   it("uses honest unavailable states for incomplete operations",()=>{

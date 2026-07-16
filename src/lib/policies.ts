@@ -25,11 +25,13 @@ export const policies={
   ]},
   shipping:{title:"Shipping Policy",updated,sections:[
     ["Destinations",o.destinations],["Processing",o.processing],["Delivery estimates",o.delivery],
-    ["Methods and charges",launchConfig.shipping.methods.length?`Available methods: ${launchConfig.shipping.methods.join(", ")}.`:"Shipping methods and charges are not currently available."],
-    ["Tracking","Tracking information is not currently available."],
-    ["Address changes","Address-change terms are not currently available."],
-    ["Delays and missing parcels","Delay and missing-parcel procedures are not currently available."],
-    ["International duties","International duty terms are not currently available."],
+    ["Methods",launchConfig.shipping.methods.length?`Available methods: ${launchConfig.shipping.methods.join(", ")}.`:"Shipping methods are not currently available."],
+    ["Shipping charges",o.shippingCharges],
+    ["Address changes","Contact customer service as soon as possible to request an address change. Changes cannot be guaranteed after an order begins processing."],
+    ["Order status and tracking","Carrier tracking numbers are not currently available. You can check your order status using Track order."],
+    ["Shipping delays","If we cannot ship within the stated processing and delivery timeframe, we will notify you of the delay and give you the choice to agree to the delay or cancel the unshipped portion of the order for a prompt refund."],
+    ["Missing parcels","If an order is marked delivered or has not arrived after the delivery estimate, contact customer service with your order number so we can review the shipment."],
+    ["International orders","We currently ship only within the United States. International shipping, duties, and taxes are not available."],
   ]},
   returns:{title:"Returns & Refunds",updated,sections:[
     ["Return window",o.returns],["Eligible condition",launchConfig.returns.acceptedCondition||"Return condition requirements are not currently available."],
