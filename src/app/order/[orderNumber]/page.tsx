@@ -2,13 +2,17 @@ import { notFound } from "next/navigation";
 import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
 import { formatMoney } from "@/lib/catalog";
 import { getOrderService } from "@/server/services";
+import { getSessionUser } from "@/server/session";
 
 
 type Props = { params: Promise<{ orderNumber: string }> };
 
 export default async function OrderConfirmationPage({ params }: Props) {
+  const session = await getSessionUser();
+  if (!session) notFound();
+
   const { orderNumber } = await params;
-  const order = await getOrderService().getByNumber(orderNumber);
+  const order = await getOrderService().getByNumberForUser(orderNumber, session.userId);
   if (!order) notFound();
 
   return (
