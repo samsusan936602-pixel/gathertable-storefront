@@ -6,7 +6,7 @@ const config: LaunchConfig = {
   business:{legalName:"Gathertable LLC",tradingName:"Gathertable",domain:"gathertable.example",publicLocation:"Denver, Colorado, United States"},
   contact:{supportEmail:"support@gathertable.example",phone:null},
   commerce:{currency:"USD",checkoutAvailable:true,conventionalPaymentAvailable:true},
-  shipping:{destinations:["Contiguous United States"],processingBusinessDays:{min:1,max:3},deliveryBusinessDays:{min:3,max:7},methods:["Standard shipping"],freeShippingThreshold:75},
+  shipping:{destinations:["Contiguous United States"],processingBusinessDays:{min:1,max:3},deliveryBusinessDays:{min:3,max:7},methods:["Standard shipping"],standardShippingCents:695,freeShippingThreshold:75},
   returns:{windowDays:30,acceptedCondition:"Unused and in original condition",method:"By mail",returnShippingResponsibility:"Customer",restockingFee:null,exchangesAccepted:true,refundBusinessDays:{min:5,max:10}},
   policyEffectiveDate:"July 13, 2026",
 };

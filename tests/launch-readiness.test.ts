@@ -15,6 +15,7 @@ const completeConfig: LaunchConfig = {
     processingBusinessDays: { min: 1, max: 3 },
     deliveryBusinessDays: { min: 3, max: 7 },
     methods: ["Standard shipping"],
+    standardShippingCents: 695,
     freeShippingThreshold: 75,
   },
   returns: {
@@ -45,6 +46,7 @@ describe("launch readiness", () => {
     ["shipping.destinations", { shipping: { ...completeConfig.shipping, destinations: [] } }],
     ["shipping.processingBusinessDays", { shipping: { ...completeConfig.shipping, processingBusinessDays: null } }],
     ["shipping.deliveryBusinessDays", { shipping: { ...completeConfig.shipping, deliveryBusinessDays: null } }],
+    ["shipping.standardShippingCents", { shipping: { ...completeConfig.shipping, standardShippingCents: -1 } }],
     ["returns.windowDays", { returns: { ...completeConfig.returns, windowDays: null } }],
     ["returns.method", { returns: { ...completeConfig.returns, method: "" } }],
     ["returns.refundBusinessDays", { returns: { ...completeConfig.returns, refundBusinessDays: null } }],

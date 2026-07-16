@@ -23,6 +23,7 @@ export type LaunchConfig = {
     processingBusinessDays: DayRange | null;
     deliveryBusinessDays: DayRange | null;
     methods: string[];
+    standardShippingCents: number;
     freeShippingThreshold: number | null;
   };
   returns: {
@@ -60,6 +61,7 @@ export function validateLaunchReadiness(config: LaunchConfig): ReadinessIssue[] 
   if (!validRange(config.shipping.processingBusinessDays)) add("shipping.processingBusinessDays", "Add a valid processing-time range.");
   if (!validRange(config.shipping.deliveryBusinessDays)) add("shipping.deliveryBusinessDays", "Add a valid delivery-time range.");
   if (config.shipping.methods.length === 0) add("shipping.methods", "Add at least one shipping method.");
+  if (config.shipping.standardShippingCents < 0) add("shipping.standardShippingCents", "Set a non-negative standard shipping price.");
   if (!config.returns.windowDays || config.returns.windowDays < 1) add("returns.windowDays", "Add the return window in days.");
   if (!present(config.returns.acceptedCondition)) add("returns.acceptedCondition", "Describe accepted return condition.");
   if (!present(config.returns.method)) add("returns.method", "Add a return method.");

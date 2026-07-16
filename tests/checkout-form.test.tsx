@@ -48,6 +48,8 @@ describe("CheckoutForm readiness", () => {
     expect(screen.getByRole("heading", { name: "Complete your order" })).toBeInTheDocument();
     expect(screen.getByRole("textbox", { name: "Email" })).toBeInTheDocument();
     expect(screen.getByText(/Dice Tray/)).toBeInTheDocument();
+    expect(screen.getByText("Shipping").parentElement).toHaveTextContent("$6.95");
+    expect(screen.getByText("Total").parentElement).toHaveTextContent("$46.94");
     expect(screen.queryByText(/demo|test|production/i)).not.toBeInTheDocument();
   });
 });

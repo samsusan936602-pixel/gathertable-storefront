@@ -6,6 +6,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ShoppingBag, Spinner } from "@phosphor-icons/react";
 import { formatMoney } from "@/lib/catalog";
+import { calculateShippingCents } from "@/lib/shipping";
+import { launchConfig } from "@/config/launch";
 import { useStore } from "./store-provider";
 
 export function CheckoutForm() {
@@ -14,6 +16,7 @@ export function CheckoutForm() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
+  const shipping = calculateShippingCents(subtotal, launchConfig.shipping);
 
   const handleSubmit = useCallback(
     async (e: React.FormEvent<HTMLFormElement>) => {
@@ -31,7 +34,7 @@ export function CheckoutForm() {
         state: form.get("state") as string,
         zip: form.get("zip") as string,
         subtotalCents: subtotal,
-        shippingCents: 0,
+        shippingCents: shipping,
         card: {
           name: form.get("cardName") as string,
           number: form.get("cardNumber") as string,
@@ -67,7 +70,7 @@ export function CheckoutForm() {
       setSuccess(true);
       router.push(`/order/${data.order.orderNumber}/`);
     },
-    [lines, subtotal, clear, router],
+    [lines, subtotal, shipping, clear, router],
   );
 
   if (!hydrated) {
@@ -91,7 +94,6 @@ export function CheckoutForm() {
     );
   }
 
-  const shipping = 0;
   const total = subtotal + shipping;
 
   return (

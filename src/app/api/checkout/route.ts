@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import { checkoutSchema } from "@/lib/checkout";
+import { calculateShippingCents } from "@/lib/shipping";
+import { launchConfig } from "@/config/launch";
 import { getPaymentService, getOrderService, getEmailService, getAuthService, } from "@/server/services";
 import { paymentCardSchema } from "@/server/services/types";
 import { getSessionUser } from "@/server/session";
@@ -22,7 +24,7 @@ export async function POST(request: Request) {
   }
 
   const subtotalCents = Math.round(body.subtotalCents ?? 0);
-  const shippingCents = Math.round(body.shippingCents ?? 0);
+  const shippingCents = calculateShippingCents(subtotalCents, launchConfig.shipping);
   const totalCents = subtotalCents + shippingCents;
 
   const payment = await getPaymentService().authorize({

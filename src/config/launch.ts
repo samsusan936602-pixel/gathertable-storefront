@@ -26,6 +26,7 @@ export const launchConfig: LaunchConfig = {
     processingBusinessDays: { min: 1, max: 3 },
     deliveryBusinessDays: { min: 3, max: 7 },
     methods: ["Standard"],
+    standardShippingCents: 695,
     freeShippingThreshold: 75,
   },
   returns: {
