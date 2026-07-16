@@ -1,11 +1,23 @@
 import { cleanup, render, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { Footer } from "@/components/footer";
-import { launchConfig } from "@/config/launch";
+import type { PlannedPaymentMethod } from "@/lib/launch-readiness";
 import ContactPage from "@/app/contact/page";
 import FaqPage from "@/app/faq/page";
 
-afterEach(cleanup);
+afterEach(()=>{cleanup();vi.doUnmock("@/config/launch");vi.resetModules();});
+
+type TrustConfig = {
+  legalDetails?: { entityType: string; jurisdiction: string; entityId: string; legalAddress: string };
+  paymentMethods?: PlannedPaymentMethod[];
+};
+
+async function renderFooterWithTrustConfig({legalDetails,paymentMethods}:TrustConfig){
+  vi.resetModules();
+  vi.doMock("@/config/launch",()=>({launchConfig:{business:{legalName:"LEANGEL VONIX INC",tradingName:"Gathertable",publicLocation:"Salt Lake City, Utah, United States",legalDetails},contact:{supportEmail:"support@gathertable.store",phone:"654-654-9889"},commerce:{plannedPaymentMethods:paymentMethods}}}));
+  const {Footer:ConfiguredFooter}=await import("@/components/footer");
+  render(<ConfiguredFooter/>);
+}
 describe("merchant trust pages",()=>{
   it("links every required store and policy destination",()=>{
     render(<Footer/>);
@@ -17,6 +29,8 @@ describe("merchant trust pages",()=>{
   it("shows forthcoming payment options and verified business details",()=>{
     render(<Footer/>);
 
+    expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--split");
+
     for(const text of ["Payment options coming soon.","LEANGEL VONIX INC","Corporation / Colorado","Entity ID: 2607071085598B","909 Nocturne Dr, Salt Lake City, UT 84116","654-654-9889"]){
       expect(screen.getByText(text)).toBeVisible();
     }
@@ -25,19 +39,23 @@ describe("merchant trust pages",()=>{
     }
     expect(document.body).not.toHaveTextContent(/secure payment|accepted payment methods|guaranteed approval/i);
   });
-  it("omits the trust band when no optional trust details are configured",()=>{
-    const legalDetails=launchConfig.business.legalDetails;
-    const plannedPaymentMethods=launchConfig.commerce.plannedPaymentMethods;
-    launchConfig.business.legalDetails=undefined;
-    launchConfig.commerce.plannedPaymentMethods=undefined;
+  it("uses one full-width trust panel for payment-only configuration",async()=>{
+    await renderFooterWithTrustConfig({paymentMethods:["visa"]});
 
-    try{
-      render(<Footer/>);
-      expect(screen.queryByLabelText("Payment options and business information")).not.toBeInTheDocument();
-    }finally{
-      launchConfig.business.legalDetails=legalDetails;
-      launchConfig.commerce.plannedPaymentMethods=plannedPaymentMethods;
-    }
+    expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--single");
+    expect(screen.getByRole("img",{name:"Visa"})).toBeInTheDocument();
+    expect(screen.queryByText("LEANGEL VONIX INC")).not.toBeInTheDocument();
+  });
+  it("uses one full-width trust panel for legal-only configuration",async()=>{
+    await renderFooterWithTrustConfig({legalDetails:{entityType:"Corporation",jurisdiction:"Colorado",entityId:"2607071085598B",legalAddress:"909 Nocturne Dr, Salt Lake City, UT 84116"}});
+
+    expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--single");
+    expect(screen.getByText("LEANGEL VONIX INC")).toBeInTheDocument();
+    expect(screen.queryByText("Payment options coming soon.")).not.toBeInTheDocument();
+  });
+  it("omits the trust band when no optional trust details are configured",async()=>{
+    await renderFooterWithTrustConfig({});
+    expect(screen.queryByLabelText("Payment options and business information")).not.toBeInTheDocument();
   });
   it("provides an honest contact route state",()=>{
     render(<ContactPage/>);
