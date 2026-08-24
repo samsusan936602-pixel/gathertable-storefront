@@ -32,7 +32,7 @@ export interface InventoryService {
 }
 
 export interface EmailService {
-  readonly provider: "simulated" | "smtp";
+  readonly provider: "simulated" | "smtp" | "brevo";
   send(input: { to: string; subject: string; body: string }): Promise<{ id: string }>;
 }
 
@@ -91,6 +91,7 @@ export type OrderInput = {
   shippingMethod: string;
   subtotalCents: number;
   shippingCents: number;
+  taxCents?: number;
   totalCents: number;
   currency: string;
   paymentRef: string;
@@ -112,6 +113,7 @@ export type OrderSummary = {
   shippingMethod: string;
   subtotalCents: number;
   shippingCents: number;
+  taxCents: number;
   totalCents: number;
   currency: string;
   lines: OrderLineInput[];
@@ -126,6 +128,7 @@ export type OrderHelpLookup = z.infer<typeof orderHelpLookupSchema>;
 export interface OrderService {
   create(input: OrderInput): Promise<OrderSummary>;
   getByNumber(orderNumber: string): Promise<OrderSummary | null>;
+  getByPaymentRef(paymentRef: string): Promise<OrderSummary | null>;
   getByNumberAndEmail(orderNumber: string, email: string): Promise<OrderSummary | null>;
   getByNumberForUser(orderNumber: string, userId: string): Promise<OrderSummary | null>;
   listForUser(userId: string): Promise<OrderSummary[]>;

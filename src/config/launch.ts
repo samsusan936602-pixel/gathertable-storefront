@@ -14,7 +14,7 @@ export const launchConfig: LaunchConfig = {
       legalAddress: "909 Nocturne Dr, Salt Lake City, UT 84116",
     },
   },
-  contact: { supportEmail: "support@gathertable.store", phone: "654-654-9889" },
+  contact: { supportEmail: "support@elvorace.com", phone: "654-654-9889" },
   commerce: {
     currency: "USD",
     checkoutAvailable: true,

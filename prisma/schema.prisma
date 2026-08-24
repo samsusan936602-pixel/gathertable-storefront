@@ -37,6 +37,7 @@ model Order {
   shippingMethod  String
   subtotalCents   Int
   shippingCents   Int
+  taxCents        Int         @default(0)
   totalCents      Int
   currency        String      @default("USD")
   paymentRef      String
@@ -47,6 +48,7 @@ model Order {
   updatedAt       DateTime    @updatedAt
 
   @@index([email])
+  @@index([paymentRef])
   @@index([userId])
 }
 

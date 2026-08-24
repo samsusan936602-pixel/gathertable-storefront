@@ -3,23 +3,19 @@ import { POST } from "@/app/api/checkout/route";
 
 const services = vi.hoisted(() => ({
   authorize: vi.fn(),
-  create: vi.fn(),
-  send: vi.fn(),
-  getUser: vi.fn(),
 }));
-const session = vi.hoisted(() => ({ getSessionUser: vi.fn() }));
 
 const catalog = vi.hoisted(() => ({ getProducts: vi.fn() }));
+const stripe = vi.hoisted(() => ({
+  createEmbeddedCheckoutSession: vi.fn(),
+}));
 
 vi.mock("@/server/services", () => ({
   getPaymentService: () => ({ authorize: services.authorize }),
-  getOrderService: () => ({ create: services.create }),
-  getEmailService: () => ({ send: services.send }),
-  getAuthService: () => ({ getUser: services.getUser }),
 }));
 
-vi.mock("@/server/session", () => ({ getSessionUser: session.getSessionUser }));
 vi.mock("@/lib/products", () => ({ getProducts: catalog.getProducts }));
+vi.mock("@/server/stripe", () => ({ createEmbeddedCheckoutSession: stripe.createEmbeddedCheckoutSession }));
 
 const product = {
   id: "tray",
@@ -37,64 +33,48 @@ const product = {
   variants: [{ id: "walnut", sku: "tray-walnut", options: { Color: "Walnut" }, price: 4500, available: true, image: "/tray.jpg" }],
 };
 
-const checkout = {
-  email: "alex@example.com",
-  firstName: "Alex",
-  lastName: "Morgan",
-  address: "123 Game Night Ave",
-  city: "Denver",
-  state: "CO",
-  zip: "80202",
-  subtotalCents: 1,
-  shippingCents: 0,
-  card: { name: "Alex Morgan", number: "4111 1111 1111 1111", expMonth: 12, expYear: 2027, cvc: "123" },
-  lines: [{ productId: "tray", variantId: "walnut", title: "Forged title", variant: "Forged variant", priceCents: 1, quantity: 1, image: "/forged.jpg" }],
+const stripeCheckout = {
+  lines: [{ productId: "tray", variantId: "walnut", quantity: 1 }],
 };
 
 describe("POST /api/checkout", () => {
   beforeEach(() => {
     vi.resetAllMocks();
     catalog.getProducts.mockResolvedValue([product]);
+    stripe.createEmbeddedCheckoutSession.mockResolvedValue({ id: "cs_live_123", clientSecret: "cs_live_secret_123" });
     services.authorize.mockResolvedValue({ status: "succeeded", reference: "payment-1" });
-    services.create.mockImplementation(async (input) => ({
-      ...input,
-      orderNumber: "GTH-TEST",
-      status: "confirmed",
-      createdAt: "2026-07-16T00:00:00.000Z",
-    }));
-    services.send.mockResolvedValue({ id: "email-1" });
-    session.getSessionUser.mockResolvedValue(null);
   });
 
-  it("only marks an order page accessible when checkout has a valid signed-in buyer", async () => {
-    session.getSessionUser.mockResolvedValue({ userId: "user-1", email: "alex@example.com" });
-    services.getUser.mockResolvedValue({ id: "user-1", email: "alex@example.com", firstName: "Alex", lastName: "Morgan" });
-
-    const response = await POST(new Request("http://localhost/api/checkout", {
+  it("creates an embedded Stripe Checkout Session from catalog prices and US-only shipping rules", async () => {
+    const response = await POST(new Request("https://elvorace.com/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(checkout),
+      body: JSON.stringify(stripeCheckout),
     }));
 
     expect(response.status).toBe(201);
-    expect(await response.json()).toEqual({ order: { orderNumber: "GTH-TEST" }, viewerCanAccessOrder: true });
-  });
-
-  it("derives the charge from catalog prices when a client forges subtotal and line prices", async () => {
-    const response = await POST(new Request("http://localhost/api/checkout", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(checkout),
-    }));
-
-    expect(response.status).toBe(201);
-    expect(services.authorize).toHaveBeenCalledWith(expect.objectContaining({ amountCents: 5195 }));
-    expect(services.create).toHaveBeenCalledWith(expect.objectContaining({
-      subtotalCents: 4500,
+    expect(await response.json()).toEqual({ clientSecret: "cs_live_secret_123" });
+    expect(stripe.createEmbeddedCheckoutSession).toHaveBeenCalledWith(expect.objectContaining({
+      currency: "usd",
+      mode: "payment",
+      automaticTax: true,
+      allowedCountries: ["US"],
+      origin: "https://elvorace.com",
       shippingCents: 695,
-      totalCents: 5195,
-      lines: [expect.objectContaining({ title: "Dice Tray", variant: "Walnut", priceCents: 4500, image: "/tray.jpg" })],
+      lines: [expect.objectContaining({ title: "Dice Tray", variant: "Walnut", unitAmountCents: 4500, quantity: 1 })],
     }));
+    expect(services.authorize).not.toHaveBeenCalled();
+  });
+
+  it("rejects an empty cart before creating a Stripe session", async () => {
+    const response = await POST(new Request("https://elvorace.com/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ lines: [] }),
+    }));
+
+    expect(response.status).toBe(400);
+    expect(stripe.createEmbeddedCheckoutSession).not.toHaveBeenCalled();
   });
 
   it.each([
@@ -105,10 +85,11 @@ describe("POST /api/checkout", () => {
     const response = await POST(new Request("http://localhost/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...checkout, lines: [{ ...checkout.lines[0], ...lineOverride }] }),
+      body: JSON.stringify({ lines: [{ ...stripeCheckout.lines[0], ...lineOverride }] }),
     }));
 
     expect(response.status).toBe(422);
     expect(services.authorize).not.toHaveBeenCalled();
+    expect(stripe.createEmbeddedCheckoutSession).not.toHaveBeenCalled();
   });
 });

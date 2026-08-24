@@ -16,6 +16,7 @@ function toSummary(record: {
   shippingMethod: string;
   subtotalCents: number;
   shippingCents: number;
+  taxCents?: number;
   totalCents: number;
   currency: string;
   items: Array<{
@@ -42,6 +43,7 @@ function toSummary(record: {
     shippingMethod: record.shippingMethod,
     subtotalCents: record.subtotalCents,
     shippingCents: record.shippingCents,
+    taxCents: record.taxCents ?? 0,
     totalCents: record.totalCents,
     currency: record.currency,
     lines: record.items.map((l) => ({
@@ -73,6 +75,7 @@ export class PrismaOrderService implements OrderService {
         shippingMethod: input.shippingMethod,
         subtotalCents: input.subtotalCents,
         shippingCents: input.shippingCents,
+        taxCents: input.taxCents ?? 0,
         totalCents: input.totalCents,
         currency: input.currency,
         paymentRef: input.paymentRef,
@@ -97,6 +100,14 @@ export class PrismaOrderService implements OrderService {
   async getByNumber(orderNumber: string): Promise<OrderSummary | null> {
     const record = await prisma.order.findUnique({
       where: { orderNumber },
+      include: { items: true },
+    });
+    return record ? toSummary(record) : null;
+  }
+
+  async getByPaymentRef(paymentRef: string): Promise<OrderSummary | null> {
+    const record = await prisma.order.findFirst({
+      where: { paymentRef },
       include: { items: true },
     });
     return record ? toSummary(record) : null;

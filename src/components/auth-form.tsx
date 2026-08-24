@@ -6,8 +6,9 @@ import Link from "next/link";
 import { UserCircle, Spinner } from "@phosphor-icons/react";
 
 type Mode = "login" | "register";
+type AccountUser = { id: string; email: string; firstName: string; lastName: string };
 
-export function AuthForm() {
+export function AuthForm({ onAuthenticated }: { onAuthenticated?: (user: AccountUser) => void }) {
   const router = useRouter();
   const [mode, setMode] = useState<Mode>("login");
   const [error, setError] = useState("");
@@ -42,9 +43,10 @@ export function AuthForm() {
         return;
       }
 
+      onAuthenticated?.(data.user);
       router.refresh();
     },
-    [mode, router],
+    [mode, onAuthenticated, router],
   );
 
   return (

@@ -509,7 +509,7 @@ describe("proposed source configuration", () => {
     expect(proposedSources).toEqual([
       { id: "fanroll-dice-trays", domain: "www.fanrolldice.com", url: "https://www.fanrolldice.com/collections/dice-tray", parser: "html-collection", productLinkSelector: "a[href*='/products/']", context: { merchant: "FanRoll", currency: "USD", category: "dice-accessories" } },
       { id: "fanroll-dice-bags", domain: "www.fanrolldice.com", url: "https://www.fanrolldice.com/collections/dice-bags", parser: "html-collection", productLinkSelector: "a[href*='/products/']", context: { merchant: "FanRoll", currency: "USD", category: "rpg-accessories" } },
-      { id: "ultimate-guard-card-cases", domain: "ultimateguard.com", url: "https://ultimateguard.com/en/Card-Cases/", parser: "html-collection", productLinkSelector: "a.product-name", context: { merchant: "Ultimate Guard", currency: "EUR", category: "card-game-tools" } },
+      { id: "ultimate-guard-card-cases", domain: "ultimateguard.com", url: "https://ultimateguard.com/en/Card-Cases/", parser: "html-collection", productLinkSelector: "a.product-name", context: { merchant: "Ultimate Guard", currency: "USD", category: "card-game-tools" } },
       { id: "broken-token-card-holders", domain: "thebrokentoken.com", url: "https://thebrokentoken.com/collections/card-holders", parser: "html-collection", productLinkSelector: "a[href*='/products/']", context: { merchant: "The Broken Token", currency: "USD", category: "card-game-tools" } },
       { id: "broken-token-dice-towers", domain: "thebrokentoken.com", url: "https://thebrokentoken.com/collections/dice-towers", parser: "html-collection", productLinkSelector: "a[href*='/products/']", context: { merchant: "The Broken Token", currency: "USD", category: "game-night-accessories" } },
       { id: "army-painter-tools", domain: "thearmypainter.com", url: "https://thearmypainter.com/collections/tools", parser: "html-collection", productLinkSelector: "a[href*='/products/']", context: { merchant: "The Army Painter", currency: "USD", category: "miniature-gaming-accessories" } },
@@ -528,6 +528,7 @@ describe("proposed source configuration", () => {
       expect(candidate.productLinkSelector).toBeTruthy();
       expect(candidate.context).toBeTruthy();
       expect(approvedIds.has(candidate.id)).toBe(false);
+      expect(candidate.context?.currency).toBe("USD");
       expect(approvedSources).not.toContain(candidate);
     }
   });

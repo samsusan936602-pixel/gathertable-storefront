@@ -3,6 +3,7 @@
 import { useCallback, useState } from "react";
 import Link from "next/link";
 import { Spinner } from "@phosphor-icons/react";
+import { launchConfig } from "@/config/launch";
 
 export default function ContactPage() {
   const [error, setError] = useState("");
@@ -60,6 +61,7 @@ export default function ContactPage() {
       <p className="eyebrow">Customer care</p>
       <h1>Get in touch</h1>
       <p>Send us a message and we&apos;ll reply by email.</p>
+      <p>Prefer email? <a href={`mailto:${launchConfig.contact.supportEmail}`}>{launchConfig.contact.supportEmail}</a></p>
 
       <form onSubmit={handleSubmit} className="contact-form">
         <div className="field-row">

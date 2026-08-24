@@ -1,4 +1,5 @@
 import { PrismaAuthService } from "./auth";
+import { BrevoEmailService } from "./brevo/email";
 import { PrismaOrderService } from "./orders";
 import { SimulatedEmailService } from "./simulated/email";
 import { SimulatedInventoryService } from "./simulated/inventory";
@@ -18,6 +19,7 @@ export function getInventoryService(): InventoryService {
 
 export function getEmailService(): EmailService {
   const provider = process.env.EMAIL_PROVIDER ?? "simulated";
+  if (provider === "brevo") return new BrevoEmailService();
   if (provider === "smtp") throw new Error("The SMTP adapter requires mail credentials and is not configured yet.");
   return new SimulatedEmailService();
 }

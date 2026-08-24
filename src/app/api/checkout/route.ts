@@ -1,15 +1,22 @@
 import { NextResponse } from "next/server";
-import { checkoutSchema } from "@/lib/checkout";
+import { z } from "zod";
 import { calculateShippingCents } from "@/lib/shipping";
 import { launchConfig } from "@/config/launch";
 import { getProducts } from "@/lib/products";
-import { getPaymentService, getOrderService, getEmailService, getAuthService, } from "@/server/services";
-import { paymentCardSchema, type OrderLineInput } from "@/server/services/types";
-import { getSessionUser } from "@/server/session";
+import { createEmbeddedCheckoutSession } from "@/server/stripe";
+import type { EmbeddedCheckoutLine } from "@/server/stripe";
+import type { OrderLineInput } from "@/server/services/types";
 import type { ConsumerProduct } from "@/types/catalog";
 
 const MAX_PERSISTED_CENTS = 2_147_483_647;
 const validPersistedInt = (value: number) => Number.isSafeInteger(value) && value >= 0 && value <= MAX_PERSISTED_CENTS;
+const checkoutSessionSchema = z.object({
+  lines: z.array(z.object({
+    productId: z.string().min(1),
+    variantId: z.string().min(1),
+    quantity: z.coerce.number().int().min(1).max(MAX_PERSISTED_CENTS),
+  })).min(1),
+});
 
 function resolveOrderLines(lines: unknown, products: ConsumerProduct[]): OrderLineInput[] | null {
   if (!Array.isArray(lines) || lines.length === 0) return null;
@@ -39,24 +46,27 @@ function resolveOrderLines(lines: unknown, products: ConsumerProduct[]): OrderLi
   return resolved;
 }
 
+function checkoutOrigin(request: Request) {
+  const url = new URL(request.url);
+  const forwardedProto = request.headers.get("x-forwarded-proto");
+  const forwardedHost = request.headers.get("x-forwarded-host");
+  if (forwardedHost) return `${forwardedProto ?? url.protocol.replace(":", "")}://${forwardedHost}`;
+  return url.origin;
+}
+
 export async function POST(request: Request) {
   const body = await request.json();
 
-  const addressParsed = checkoutSchema.safeParse(body);
-  if (!addressParsed.success) {
-    return NextResponse.json({ error: addressParsed.error.flatten().fieldErrors }, { status: 422 });
-  }
-
-  const cardParsed = paymentCardSchema.safeParse(body.card);
-  if (!cardParsed.success) {
-    return NextResponse.json({ error: "Payment information is invalid." }, { status: 422 });
-  }
-
-  if (!body.lines?.length) {
+  if (!Array.isArray(body.lines) || body.lines.length === 0) {
     return NextResponse.json({ error: "Cart is empty." }, { status: 400 });
   }
 
-  const lines = resolveOrderLines(body.lines, await getProducts());
+  const parsed = checkoutSessionSchema.safeParse(body);
+  if (!parsed.success) {
+    return NextResponse.json({ error: parsed.error.flatten().fieldErrors }, { status: 422 });
+  }
+
+  const lines = resolveOrderLines(parsed.data.lines, await getProducts());
   if (!lines) {
     return NextResponse.json({ error: "Cart contains invalid items." }, { status: 422 });
   }
@@ -68,46 +78,24 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Cart total is invalid." }, { status: 422 });
   }
 
-  const payment = await getPaymentService().authorize({
-    amountCents: totalCents,
-    currency: "USD",
-    card: cardParsed.data,
-  });
-
-  if (payment.status === "declined") {
-    return NextResponse.json({ error: payment.reason }, { status: 402 });
-  }
-
-  const session = await getSessionUser();
-  const authService = getAuthService();
-  const user = session ? await authService.getUser(session.userId) : null;
-
-  const order = await getOrderService().create({
-    email: addressParsed.data.email,
-    firstName: addressParsed.data.firstName,
-    lastName: addressParsed.data.lastName,
-    address: addressParsed.data.address,
-    city: addressParsed.data.city,
-    state: addressParsed.data.state,
-    zip: addressParsed.data.zip,
-    shippingMethod: "standard",
-    subtotalCents,
+  const stripeLines: EmbeddedCheckoutLine[] = lines.map((line) => ({
+    productId: line.productId,
+    variantId: line.variantId,
+    title: line.title,
+    variant: line.variant,
+    unitAmountCents: line.priceCents,
+    quantity: line.quantity,
+    image: line.image,
+  }));
+  const session = await createEmbeddedCheckoutSession({
+    origin: checkoutOrigin(request),
+    mode: "payment",
+    currency: "usd",
+    automaticTax: true,
+    allowedCountries: ["US"],
     shippingCents,
-    totalCents,
-    currency: "USD",
-    paymentRef: payment.reference,
-    userId: user?.id,
-    lines,
+    lines: stripeLines,
   });
 
-  await getEmailService().send({
-    to: order.email,
-    subject: `Order confirmed — ${order.orderNumber}`,
-    body: `Thank you for your order ${order.orderNumber}! Your total is $${(order.totalCents / 100).toFixed(2)}.`,
-  });
-
-  return NextResponse.json({
-    order: { orderNumber: order.orderNumber },
-    viewerCanAccessOrder: Boolean(user),
-  }, { status: 201 });
+  return NextResponse.json({ clientSecret: session.clientSecret }, { status: 201 });
 }

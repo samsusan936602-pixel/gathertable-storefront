@@ -41,5 +41,5 @@ export default function AccountPage() {
     );
   }
 
-  return <section className="auth-page"><AuthForm /></section>;
+  return <section className="auth-page"><AuthForm onAuthenticated={setUser} /></section>;
 }
