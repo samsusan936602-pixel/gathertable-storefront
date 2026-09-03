@@ -3,7 +3,7 @@ import { z } from "zod";
 /**
  * Service contracts for every backend capability the storefront uses.
  * Each capability ships with a simulated adapter today; production adapters
- * (Stripe, transactional email, an external commerce backend) implement the
+ * (transactional email or an external commerce backend) implement the
  * same interface and are selected through environment configuration.
  */
 
@@ -21,7 +21,7 @@ export type PaymentResult =
   | { status: "declined"; reason: string };
 
 export interface PaymentService {
-  readonly provider: "simulated" | "stripe";
+  readonly provider: "simulated";
   authorize(input: { amountCents: number; currency: string; card: PaymentCard }): Promise<PaymentResult>;
 }
 

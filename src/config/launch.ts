@@ -17,9 +17,9 @@ export const launchConfig: LaunchConfig = {
   contact: { supportEmail: "support@elvorace.com", phone: "654-654-9889" },
   commerce: {
     currency: "USD",
-    checkoutAvailable: true,
-    conventionalPaymentAvailable: true,
-    plannedPaymentMethods: ["visa", "mastercard", "american-express", "paypal", "apple-pay"],
+    checkoutAvailable: false,
+    conventionalPaymentAvailable: false,
+    plannedPaymentMethods: [],
   },
   shipping: {
     destinations: ["United States"],

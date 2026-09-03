@@ -27,18 +27,17 @@ describe("merchant trust pages",()=>{
     }
     expect(document.body).not.toHaveTextContent(/secure payment|guaranteed approval/i);
   });
-  it("shows forthcoming payment options and verified business details",()=>{
+  it("shows verified business details while payment options are unavailable",()=>{
     render(<Footer/>);
 
-    expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--split");
+    expect(screen.getByLabelText("Payment options and business information")).toHaveClass("footer-trust--single");
     expect(screen.getByText("LEANGEL VONIX")).toBeVisible();
 
-    for(const text of ["Additional payment options coming soon.","LEANGEL VONIX INC","Corporation / Colorado","Entity ID: 2607071085598B","909 Nocturne Dr, Salt Lake City, UT 84116","654-654-9889"]){
+    for(const text of ["LEANGEL VONIX INC","Corporation / Colorado","Entity ID: 2607071085598B","909 Nocturne Dr, Salt Lake City, UT 84116","654-654-9889"]){
       expect(screen.getByText(text)).toBeVisible();
     }
-    for(const name of ["Visa","Mastercard","American Express","PayPal","Apple Pay"]){
-      expect(screen.getByRole("img",{name})).toBeInTheDocument();
-    }
+    expect(screen.queryByText("Additional payment options coming soon.")).not.toBeInTheDocument();
+    expect(screen.queryByRole("img",{name:"Visa"})).not.toBeInTheDocument();
     expect(document.body).not.toHaveTextContent(/secure payment|accepted payment methods|guaranteed approval/i);
   });
   it("uses the fallback disclosure when conventional payment is unavailable",async()=>{

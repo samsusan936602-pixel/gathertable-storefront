@@ -8,8 +8,6 @@ import { SimulatedSupportService } from "./simulated/support";
 import type { AuthService, EmailService, InventoryService, OrderService, PaymentService, SupportService } from "./types";
 
 export function getPaymentService(): PaymentService {
-  const provider = process.env.PAYMENT_PROVIDER ?? "simulated";
-  if (provider === "stripe") throw new Error("The Stripe adapter requires STRIPE_SECRET_KEY and is not configured yet.");
   return new SimulatedPaymentService();
 }
 
